@@ -4643,6 +4643,55 @@ body:has(#careFood.active) .app:has(#careFood[data-f-telegram="true"]){padding-t
 #careFood .f-journey-capacity>div>span{color:var(--muted)}
 #careFood .f-orient-connector+.f-orient-heading{margin-top:0;padding-top:3px;border:0}
 </style>
+<style id="mbs-food-editorial-layout">
+#careFood .f-shell{grid-template-columns:minmax(0,1fr);gap:12px}
+#careFood .f-shell>*{min-width:0;max-width:100%}
+#careFood h1,#careFood h2,#careFood h3{overflow-wrap:break-word;word-break:normal;text-wrap:balance}
+#careFood p,#careFood .f-sub,#careFood .f-orient-copy>span,#careFood .f-orient-description,#careFood .f-orient-result>span{overflow-wrap:break-word;word-break:normal;text-align:left;text-wrap:pretty}
+#careFood .f-card{gap:10px;padding:12px}
+#careFood .f-home-group{gap:8px;margin-top:6px}
+#careFood .f-group-heading{line-height:1.35;align-items:center}
+#careFood .f-grid,#careFood .f-grid3{align-items:stretch}
+#careFood .f-navarrow{gap:9px;align-items:center}
+#careFood .f-navarrow .f-grow{text-align:left}
+#careFood .f-photo-copy{min-width:0;gap:5px}
+#careFood .f-photo-copy .f-row{align-items:flex-start}
+#careFood .f-photo-copy button.f-plain{white-space:normal;overflow-wrap:break-word;text-align:left}
+#careFood button.f-tile{text-wrap:pretty;overflow-wrap:break-word}
+#careFood .f-catalog-label h3{text-wrap:nowrap}
+#careFood .f-catalog-label span{font-weight:400}
+#careFood .f-orientation{gap:10px}
+#careFood .f-orient-intro{max-width:60ch}
+#careFood .f-orient-heading{margin-top:8px;padding-top:10px;gap:5px}
+#careFood .f-orient-heading h2{display:flex;align-items:baseline;gap:7px;text-wrap:balance}
+#careFood .f-orient-heading h2 span{flex:none;margin:0}
+#careFood button.f-orient-link{align-items:flex-start;padding:12px;gap:9px}
+#careFood .f-orient-ico,#careFood .f-orient-link>.f-icon-svg:last-child{margin-top:2px}
+#careFood .f-orient-copy{gap:4px;text-align:left}
+#careFood .f-orient-copy strong{display:block;text-wrap:balance;overflow-wrap:break-word}
+#careFood .f-orient-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#careFood .f-orient-grid .f-orient-copy>span{font-size:13px;line-height:1.5}
+#careFood .f-orient-grid .f-orient-copy strong{font-size:15px}
+#careFood .f-orient-final p,#careFood .f-journey-loop p{text-align:center}
+#careFood button.f-orient-step{gap:8px;padding:12px}
+#careFood .f-orient-step-head{align-items:center;gap:7px}
+#careFood .f-orient-step-head strong{min-width:0;line-height:1.3;text-wrap:balance}
+#careFood .f-orient-question{line-height:1.45}
+#careFood .f-orient-result{gap:3px;padding-top:7px}
+#careFood .f-journey-capacity>div{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;font-size:14px;padding:8px 0}
+#careFood .f-journey-capacity strong{font-weight:600;overflow-wrap:break-word}
+#careFood .f-orient-end{gap:7px;padding:13px}
+#careFood .f-journey-pills{display:flex;flex-wrap:wrap;align-items:center;gap:5px}
+#careFood .f-journey-unit{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+#careFood .f-journey-unit b{font-weight:600;background:#efe8ec;padding:5px 7px;border-radius:6px;font-size:13px}
+#careFood .f-journey-unit:last-child b{background:#dfcedd}
+
+
+#careFood .f-journal{white-space:pre-wrap;overflow-wrap:break-word}
+#careFood .f-meal-type{gap:8px}
+#careFood .f-listrow .f-grow{overflow-wrap:break-word}
+@media(max-width:360px){#careFood .f-catalog-label h3{text-wrap:balance}#careFood .f-orient-grid .f-orient-copy strong{font-size:14px}#careFood .f-journey-capacity>div{font-size:13px}}
+</style>
 </head>
 
 
@@ -12550,7 +12599,7 @@ function orientationView(){
  const step=(n,t,q,d,r,ico,action)=>btn(`<span class="f-orient-step-head"><span class="f-orient-num">${n}</span><strong>${t}</strong>${icon(ico)}</span><span class="f-orient-question">${q}</span><span class="f-orient-description">${d}</span><span class="f-orient-result"><small>REZULTAT</small><span>${r}</span></span>`,action,'f-orient-step');
  return `<div class="f-orientation">
  <h1>Cum folosesc această secțiune?</h1><p class="f-orient-intro">Logica secțiunii Alimentație MBS® este trecerea de la înțelegere la aplicare, organizare și autoobservare. Nu primești pur și simplu un meniu alimentar, ci instrumentele prin care îți poți construi propria alimentație.</p>
- <div class="f-orient-summary"><h3>Firul logic</h3><div class="f-journey-pills">${['Înțeleg','Cunosc','Aleg','Organizez','Aplic','Observ','Adaptez'].map((t,i)=>'<span>'+t+'</span>'+(i<6?'<span class="f-journey-arrow">→</span>':'')).join('')}</div><p>Un proces circular, nu un program liniar obligatoriu.</p></div>
+ <div class="f-orient-summary"><h3>Firul logic</h3><div class="f-journey-pills">${['Înțeleg','Cunosc','Aleg','Organizez','Aplic','Observ','Adaptez'].map((t,i)=>'<span class="f-journey-unit">'+(i?'<span class="f-journey-arrow">→</span>':'')+'<b>'+t+'</b></span>').join('')}</div><p>Un proces circular, nu un program liniar obligatoriu.</p></div>
  ${intro('01','Descoperă','Înțeleg relația mea cu alimentația.')}
  <div class="f-orient-card">${link('Înțelegere','Descoperă procesele care influențează comportamentul alimentar.','book','education:foodUnderstand')}${link('Autoobservare','Învață să recunoști propriile senzații, reacții și nevoi.','eye','education:foodObserve')}${link('Susținere','Explorează practici pe care le poți integra în viața cotidiană.','heart','education:foodSupport')}</div>
  ${conn('De la înțelegere la cunoaștere')}
