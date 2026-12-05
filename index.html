@@ -4570,6 +4570,8 @@ html:has(#careFood.active){scroll-behavior:auto!important;}
 <style id="mbs-food-mobile-fit">
 body:has(#careFood.active) .app{padding-top:0!important;padding-left:0!important;padding-right:0!important}
 #careFood .f-shell{padding-top:max(42px,calc(var(--f-tg-top,0px) + 8px),calc(env(safe-area-inset-top,0px) + 8px))!important}
+body:has(#careFood.active) .app{padding-top:var(--f-header-clearance,0px)!important}
+body:has(#careFood.active) .app:has(#careFood[data-f-telegram="true"]){padding-top:38px!important}
 #careFood .f-shell{padding-left:max(12px,env(safe-area-inset-left))!important;padding-right:max(12px,env(safe-area-inset-right))!important;gap:11px}
 #careFood h1{font-size:29px}
 #careFood h2{font-size:20px}
@@ -12565,7 +12567,7 @@ root.addEventListener('change',e=>{const el=e.target;if(el.dataset.check){const 
 root.addEventListener('input',e=>{const el=e.target;if(!el.dataset.in)return;if(el.type==='search'||el.tagName==='TEXTAREA'||['bname'].includes(el.dataset.in))handleInput(el,false)});
 function handleInput(el,commit,defer=false){const [a,id]=el.dataset.in.split(':'),v=el.value;switch(a){case 'libsearch':lib.search=v;break;case 'libsub':lib.sub=v;break;case 'btype':builder.type=v;if(v==='Cină'){builder.items=builder.items.filter(x=>food(x.id)?.c!=='F');if(builder.cat==='F')builder.cat='P'}break;case 'bsearch':builder.search=v;break;case 'bname':builder.name=v;return;case 'bq':{const x=builder.items.find(x=>x.id===Number(id));if(x)x.q=cap(v,1,10000);break}case 'catsearch':cat.search=v;break;case 'catdiet':cat.diet=v;break;case 'cattime':cat.time=v;break;case 'mealsearch':mealsSearch=v;break;case 'plandate':if(validDate(v))planDay=v;break;case 'picksearch':pickSearch=v;break;case 'pickportions':picker.portions=cap(v,1,12);break;case 'gendiet':gen.diet=v;break;case 'gentime':gen.time=v;break;case 'exsearch':exSearch=v;break;case 'gendate':if(validDate(v))genDate=v;break;case 'shopperiod':shopPeriod=v;break;case 'shopfrom':if(validDate(v))shopFrom=v;break;case 'shopto':if(validDate(v))shopTo=v;break;case 'shopsearch':shopSearch=v;break;case 'shopaddsearch':shopAddSearch=v;break;case 'shopoverride':case 'shophome':case 'shopbought':{const st=shopData().st;st[a==='shopoverride'?'override':a==='shophome'?'home':'bought'][shopEdit]=cap(v,0,1000000);save();break}case 'jdate':if(validDate(v))journalEntry.date=v;break;case 'jmeal':journalEntry.meal=v;break;case 'jnote':journalEntry.note=v;return;default:return}if(!defer)render()}
 // Outer application controls routing and its own saved/audio features. No Supabase schema is changed.
-const tg=window.Telegram?.WebApp;function safe(){root.style.setProperty('--f-tg-top',Math.max(tg?.contentSafeAreaInset?.top||0,tg?.safeAreaInset?.top||0)+'px')};safe();try{tg?.onEvent?.('safeAreaChanged',safe);tg?.onEvent?.('contentSafeAreaChanged',safe)}catch{};
+const tg=window.Telegram?.WebApp;root.dataset.fTelegram=String(Boolean(tg?.initData||tg?.platform&&tg.platform!=="unknown"&&tg.platform!=="web"));function safe(){root.style.setProperty('--f-tg-top',Math.max(tg?.contentSafeAreaInset?.top||0,tg?.safeAreaInset?.top||0)+'px')};safe();try{tg?.onEvent?.('safeAreaChanged',safe);tg?.onEvent?.('contentSafeAreaChanged',safe)}catch{};
 new MutationObserver(()=>{if(root.classList.contains('active'))render()}).observe(root,{attributes:true,attributeFilter:['class']});
 render();
 })();
