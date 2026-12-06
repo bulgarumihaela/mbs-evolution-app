@@ -4591,7 +4591,17 @@ body:has(#careFood.active) .app:has(#careFood[data-f-telegram="true"]){padding-t
 #careFood .f-help-link>span:nth-child(2){flex:1}
 #careFood .f-help-mark{display:grid;place-items:center;border:1.6px solid currentColor;border-radius:50%;width:19px;height:19px;font-size:12px;flex:none}
 #careFood .f-help-link .f-icon-svg{width:17px;height:17px;flex:none}
-#careFood .f-card.f-discover-home{background:#dfcedd;border-color:transparent}
+#careFood .f-card.f-discover-home{background:#e7d8e5;border:0;border-radius:16px;padding:6px 12px;box-shadow:none}
+#careFood .f-card.f-journal-home{background:#eef1ea;border:1.5px dashed #b9c6ad;border-radius:999px;padding:4px 14px;box-shadow:none}
+#careFood .f-discover-home .f-row,#careFood .f-journal-home .f-row{gap:10px;align-items:center;min-height:0}
+#careFood .f-discover-home .f-row>svg:first-child{width:20px;height:20px;color:#6d4f6b;stroke:#6d4f6b}
+#careFood .f-journal-home .f-row>svg:first-child{width:18px;height:18px;color:#5f7253;stroke:#5f7253}
+#careFood .f-discover-home h3{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin:0;font-weight:700;color:#6d4f6b;line-height:1.3}
+#careFood .f-journal-home h3{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin:0;font-weight:700;color:#5f7253;line-height:1.3}
+#careFood .f-discover-home .f-sub,#careFood .f-journal-home .f-sub{font-size:12.5px;line-height:1.3}
+#careFood .f-journal-home .f-sub{color:#6b7a60}
+#careFood .f-discover-home .f-row>svg:last-child,#careFood .f-journal-home .f-row>svg:last-child{width:14px;height:14px}
+#careFood .f-discover-home button,#careFood .f-journal-home button{padding:0;min-height:0}
 #careFood .f-orientation p,#careFood .f-orient-copy>span,#careFood .f-orient-description,#careFood .f-orient-result{font-size:14px;line-height:1.47}
 #careFood .f-orient-copy strong,#careFood .f-orient-step strong,#careFood .f-orient-final strong{font-size:16px}
 #careFood .f-orientation h1{font-size:29px}
@@ -4708,7 +4718,9 @@ body:has(#careFood.active) .app:has(#careFood[data-f-telegram="true"]){padding-t
 #careFood .f-shell-home .f-brand-img{width:36px;height:36px}
 #careFood .f-shell-home .f-kicker{margin:0}
 #careFood .f-shell-home>h1{line-height:1.12;margin:0}
-#careFood .f-shell-home>button.f-help-link{min-height:44px;padding:0}
+#careFood .f-shell-home>button.f-help-link{min-height:36px;padding:0;font-size:13px;font-weight:400;gap:6px}
+#careFood .f-shell-home>button.f-help-link .f-help-mark{width:16px;height:16px;font-size:10px}
+#careFood .f-shell-home>button.f-help-link .f-icon-svg{width:14px;height:14px}
 #careFood .f-shell-home>.f-hero{aspect-ratio:2.65}
 #careFood .f-shell-home>.f-sub{line-height:1.45;margin:0}
 </style>
@@ -4716,6 +4728,56 @@ body:has(#careFood.active) .app:has(#careFood[data-f-telegram="true"]){padding-t
 /* MBS Alimentație — editorial refinement; applies only to the food module */
 #careFood{--cream:#f6f2ec;--paper:#fffdf9;--line:#e4dadc;--dark:#574653;--muted:#6d6068}
 #careFood .f-shell{gap:17px}
+
+/* Descoperă nativ */
+#careFood .f-disc-list{display:grid;gap:10px}
+#careFood button.f-disc-card{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:14px;background:#fff;border:1px solid #e6dce4;border-radius:16px}
+#careFood .f-disc-num{display:grid;place-items:center;flex:none;width:28px;height:28px;border-radius:50%;background:#efe4ee;color:#7a5a76;font-size:13px;font-weight:600}
+#careFood .f-disc-copy{flex:1;display:grid;gap:2px}
+#careFood .f-disc-copy small{font-size:10.5px;letter-spacing:.14em;color:#9a7f96;font-weight:700}
+#careFood .f-disc-copy strong{font-size:15px;line-height:1.3;font-weight:600;color:#4b3948}
+#careFood .f-disc-copy span{font-size:13px;line-height:1.4;color:#745c70}
+#careFood .f-lesson{display:grid;gap:12px}
+#careFood .f-lesson-kicker{font-size:11px;letter-spacing:.14em;font-weight:700;color:#9a7f96}
+#careFood .f-lesson h1{margin:0}
+#careFood .f-lesson-audio{display:grid;gap:6px;padding:10px 12px;background:#f6f0f5;border-radius:14px}
+#careFood .f-lesson-audio small{font-size:10.5px;letter-spacing:.14em;font-weight:700;color:#7a5a76}
+#careFood .f-lesson-audio audio{width:100%;height:36px}
+#careFood .f-lesson-intro p,#careFood .f-lesson-body p{margin:0 0 8px;line-height:1.6;font-size:15px}
+#careFood .f-lesson-sec{display:grid;gap:8px}
+#careFood .f-lesson-head{display:flex;align-items:center;gap:10px}
+#careFood .f-lesson-head h2{margin:0;font-size:16px;line-height:1.3}
+#careFood .f-lesson-body ul,#careFood .f-lesson-body ol{margin:0 0 8px;padding-left:20px;line-height:1.6;font-size:15px}
+#careFood .f-lesson-body h3{margin:10px 0 4px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#7a5a76}
+#careFood .f-lesson-acts{display:grid;gap:8px;margin-top:4px}
+#careFood .f-lesson-acts button{width:100%;min-height:44px}
+#careFood .f-lesson-end{margin:4px 2px;font-size:14px;line-height:1.5;color:#745c70;text-align:center}
+#careFood .f-recipe-pick{display:grid;gap:8px}
+#careFood .f-pick-label{margin:2px 2px 0;font-size:12px;letter-spacing:.06em}
+#careFood button.f-intro-home{display:grid;gap:6px;width:100%;text-align:left;padding:12px 14px;background:linear-gradient(120deg,#e9dbe7,#f3e9f1);border:0;border-left:4px solid #8a6a86;border-radius:14px}
+#careFood .f-intro-kicker{font-size:10.5px;letter-spacing:.16em;font-weight:700;color:#8a6a86}
+#careFood .f-intro-row{display:flex;align-items:center;gap:10px}
+#careFood .f-intro-row .f-icon-svg{width:20px;height:20px;flex:none;color:#6d4f6b;stroke:#6d4f6b}
+#careFood .f-intro-row .f-icon-svg:last-child{width:14px;height:14px}
+#careFood .f-intro-copy{flex:1;display:grid;gap:1px}
+#careFood .f-intro-copy strong{font-size:16px;font-weight:600;color:#4b3948}
+#careFood .f-intro-copy span{font-size:12.5px;line-height:1.35;color:#745c70}
+#careFood button.f-journal-tool{display:flex;align-items:center;gap:12px;width:100%;text-align:left;margin-top:10px;padding:12px 14px;background:#eef1ea;border:1.5px solid #cfd9c4;border-radius:999px}
+#careFood .f-jt-icon{display:grid;place-items:center;flex:none;width:38px;height:38px;border-radius:50%;background:#5f7253}
+#careFood .f-jt-icon .f-icon-svg{width:19px;height:19px;color:#fff;stroke:#fff}
+#careFood .f-jt-copy{flex:1;display:grid;gap:1px}
+#careFood .f-jt-copy small{font-size:10px;letter-spacing:.14em;font-weight:700;color:#7d8f70}
+#careFood .f-jt-copy strong{font-size:15px;font-weight:600;color:#44523b}
+#careFood .f-jt-copy span{font-size:12.5px;color:#6b7a60}
+#careFood button.f-journal-tool>.f-icon-svg{width:14px;height:14px;color:#5f7253}
+#careFood .f-jgrp{display:grid;gap:6px;margin-top:6px}
+#careFood button.f-jgrp-head{display:flex;align-items:center;gap:8px;width:100%;text-align:left;padding:8px 0;font-size:13px;font-weight:600;letter-spacing:.04em;color:#6d4f6b;border-top:1px solid #eadfe8;border-radius:0;background:transparent}
+#careFood .f-jgrp-head>span:first-child{flex:1}
+#careFood button.f-jmore{margin-top:8px;padding:6px 0;font-size:13px;font-weight:600;color:#6d4f6b;background:transparent;text-align:left}
+#careFood .f-jchev{font-size:18px;line-height:1;color:#8a6a86}
+#careFood .f-shell-home>h1{margin-top:-9px}
+#careFood .f-shell-home>button.f-help-link{min-height:28px;margin-top:-9px}
+#careFood .f-shell-home>.f-hero{margin-top:-6px}
 #careFood .f-card{border-radius:20px;border-color:#e8e0de;box-shadow:0 3px 15px rgba(67,50,53,.035);padding:17px}
 #careFood .f-group-heading{letter-spacing:.015em;font-size:14px}
 #careFood .f-group-heading:after{background:#d9cbd3}
@@ -5767,621 +5829,6 @@ body{font-family:Arial,sans-serif!important;font-size:16px;}
 &lt;/script&gt;&lt;/body&gt;
 &lt;/html&gt;" title="Somn" loading="lazy"></iframe></section>
 <section id="careFood" class="page" aria-label="Alimentație MBS®"></section>
-<section id="foodUnderstand" class="page sleep-content-page"><button type="button" class="care-return-button" data-page="careFood">‹ Înapoi la Alimentație</button><iframe class="sleep-content-frame" srcdoc="&lt;!DOCTYPE html&gt;&lt;html lang=&quot;ro&quot;&gt;
-&lt;head&gt;&lt;base href=&quot;https://mbs-care-alimentatie.vercel.app/&quot;&gt;
-  &lt;meta charset=&quot;UTF-8&quot;&gt;
-  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
-
-  &lt;title&gt;MBS Care | Cum funcționează alimentația în raport cu corpul?&lt;/title&gt;
-
-  
-&lt;style&gt;
-*{box-sizing:border-box}body{margin:0;background:#f7f7f5;color:#3d3039;font:17px/1.65 -apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Arial,sans-serif}a{color:#79566f}h1,h2,h3,p{margin:0}h1{font-size:30px;line-height:1.3;font-weight:600}h2{font-size:22px;line-height:1.4;font-weight:600;margin:28px 0 12px}h3{font-size:19px;line-height:1.4;margin:22px 0 10px}p{margin-bottom:16px}ul,ol{padding-left:24px;margin:12px 0 20px}li{margin-bottom:8px}strong{font-weight:600}
-.container{max-width:720px;margin:auto;padding:28px 22px 36px}.mbs-page-header{margin-bottom:26px}.eyebrow{color:#98798f;font-size:13px;letter-spacing:.07em;font-weight:600;margin-bottom:14px}.subtitle{font-size:17px;color:#685761;margin-top:14px;line-height:1.65}
-.mbs-landing .mbs-page-header{text-align:center;margin-bottom:32px}.mbs-landing h1{font:500 clamp(38px,9.5vw,68px)/1.1 Georgia,&quot;Times New Roman&quot;,serif;margin-bottom:18px}.mbs-landing .subtitle{max-width:560px;margin:0 auto}.cards{display:grid;gap:14px}.card{position:relative;display:block;padding:22px;border:1px solid #e9e3e6;border-radius:18px;background:#fff;text-decoration:none;color:inherit}.top{display:flex;align-items:flex-start;gap:14px}.number{width:36px;height:36px;flex:none;display:flex;justify-content:center;align-items:center;border-radius:50%;background:#faf7f9;color:#98798f}.step{font-size:13px;letter-spacing:.07em;font-weight:600;color:#98798f;margin-bottom:7px}.card h2{font-size:21px;line-height:1.4;margin:0;padding-right:12px}.card p{font-size:17px;margin:14px 0 0;color:#685761}.arrow{position:absolute;right:16px;top:26px;font-size:23px;color:#98798f}
-.mbs-reading{text-align:left}.mbs-reading article,.mbs-reading .card{padding:0;margin:0;border:0;border-radius:0;background:none;box-shadow:none}.mbs-reading .card p{margin:0 0 16px;color:inherit}.mbs-reading h2:first-child{margin-top:0}.mbs-reading .step{font:inherit;color:inherit;letter-spacing:0;margin:24px 0}.question,.highlight,.note,.observation,.observe-box,.experiment,.important,.final{margin:22px 0;padding:18px 20px;border-left:3px solid #cdb8c7;background:#f0e8ed;border-radius:0 12px 12px 0}.question-number,.step-number{font-size:13px;font-weight:600;color:#98798f;margin-bottom:6px}.intro{margin-bottom:20px}
-.mbs-audio-player{padding:22px;background:#fff;border:1px solid #e9e3e6;border-radius:22px;margin:0 0 28px}.mbs-audio-label{font-size:14px;font-weight:500;color:#98798f;margin-bottom:16px}audio{display:block;width:100%;height:54px;color-scheme:light}
-.mbs-return-bar{position:sticky;top:0;z-index:10;background:#f7f7f5;border-bottom:1px solid #e9e3e6;padding:10px max(22px,calc((100% - 676px)/2))}.mbs-return-bar button{font:500 13px/1.4 -apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Arial,sans-serif;padding:7px 12px;color:#79566f;background:#faf6f8;border:1px solid #dbcbd5;border-radius:999px;cursor:pointer}.mbs-step-footer{margin-top:28px;padding-top:18px;border-top:1px solid #e9e3e6}.mbs-step-footer a{display:inline-block;font-size:14px;text-decoration:none;color:#79566f;padding:9px 13px;border:1px solid #dbcbd5;border-radius:12px;background:#faf6f8}.mbs-step-footer span{display:block;font-size:12px;color:#685761;margin-bottom:3px}.mbs-step-footer strong{font-size:14px;font-weight:600}footer,.footer{font-size:12px;color:#98798f;margin-top:28px}a:focus-visible,button:focus-visible{outline:2px solid #79566f;outline-offset:3px}@media(max-width:420px){.container{padding:24px 18px 30px}h1{font-size:27px}.card{padding:20px 18px}.card h2{font-size:20px}.mbs-return-bar{padding:10px 18px}}
-&lt;/style&gt;&lt;style&gt;h1{font-size:26px;line-height:1.3}.mbs-landing h1{font-size:clamp(32px,8vw,48px);margin-bottom:16px}.mbs-page-header{margin-bottom:20px}.mbs-landing .mbs-page-header{margin-bottom:24px}.card{padding:18px}.card h2{font-size:19px;line-height:1.4}.card p{font-size:16px;margin-top:10px}.cards{gap:12px}.mbs-audio-player{padding:18px;margin-bottom:22px}.question,.highlight,.note,.observation,.observe-box,.experiment,.important,.final{padding:14px 16px;margin:18px 0}h2{font-size:20px;margin-top:24px}h3{font-size:18px}@media(max-width:420px){h1{font-size:24px}.card{padding:16px}.card h2{font-size:18px}}&lt;/style&gt;&lt;style&gt;.mbs-step-footer{text-align:center;margin-top:24px;padding-top:16px}.mbs-step-footer a{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;max-width:460px;min-height:40px;margin:0 auto;padding:9px 18px;border-radius:12px;line-height:1.35}.mbs-step-footer span{display:inline;font-size:13px;margin:0}.mbs-step-footer strong{display:inline;font-size:14px;white-space:nowrap}@media(max-width:360px){.mbs-step-footer a{gap:8px;padding:9px 12px}.mbs-step-footer span{font-size:12px}.mbs-step-footer strong{font-size:13px}}&lt;/style&gt;&lt;style&gt;.card .top{display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px;align-items:start}.card .top &gt; div{min-width:0}.card h2{font-size:20px!important;line-height:1.4!important;font-weight:600;margin:0!important;padding-right:18px!important;text-wrap:balance;word-break:normal;overflow-wrap:break-word}.card{padding:20px!important}.card .arrow{right:14px;top:27px}.mbs-page-header h1{max-width:100%;text-wrap:balance;overflow-wrap:break-word}@media(max-width:420px){.card h2{font-size:19px!important}.card .top{gap:12px}.card{padding:18px!important}}&lt;/style&gt;&lt;style&gt;body{min-height:0!important}.container{padding-bottom:12px!important}.mbs-step-footer{margin-bottom:0!important;padding-bottom:0!important}&lt;/style&gt;&lt;style id=&quot;mbs-luxury-article&quot;&gt;
-body{background:#fbf9f7;color:#493c45;}
-.container{max-width:710px;padding:30px 26px 16px!important;}
-.mbs-page-header{margin:0 0 28px;padding-bottom:24px;border-bottom:1px solid #e3d8df;}
-.mbs-page-header .eyebrow{font-size:11px;letter-spacing:.15em;color:#98798f;margin-bottom:16px;}
-.mbs-page-header h1{font-family:Georgia,&#x27;Times New Roman&#x27;,serif;font-size:clamp(27px,5vw,34px)!important;font-weight:400;line-height:1.25;letter-spacing:-.015em;text-wrap:balance;color:#493641;}
-.mbs-reading{font-size:17px;line-height:1.8;}
-.mbs-reading p,.mbs-reading .card p{font-size:17px;line-height:1.8;margin:0 0 20px;color:#574b53;}
-.mbs-reading h2{font-family:Georgia,&#x27;Times New Roman&#x27;,serif;font-size:24px!important;font-weight:400;line-height:1.35;letter-spacing:-.01em;margin:34px 0 14px;color:#674e60;text-wrap:balance;}
-.mbs-reading h3{font-size:18px!important;line-height:1.45;font-weight:600;margin:26px 0 12px;color:#674e60;}
-.mbs-reading strong{font-weight:600;color:#493641;}
-.mbs-reading li{margin-bottom:10px;line-height:1.75;}
-.mbs-reading .question,.mbs-reading .highlight,.mbs-reading .note,.mbs-reading .observation,.mbs-reading .observe-box,.mbs-reading .experiment,.mbs-reading .important,.mbs-reading .final{padding:18px 20px!important;margin:24px 0!important;border:1px solid #e3d8df;border-left:2px solid #b49aae;background:#f5eff3;border-radius:4px 14px 14px 4px;box-shadow:none;}
-.mbs-reading .question p:last-child,.mbs-reading .highlight p:last-child,.mbs-reading .note p:last-child,.mbs-reading .experiment p:last-child{margin-bottom:0;}
-.mbs-audio-player{border-color:#e3d8df;border-radius:18px;padding:18px!important;background:#fffdfb;box-shadow:0 4px 16px rgba(94,74,89,.035);}
-.mbs-audio-label{font-size:11px;letter-spacing:.1em;color:#98798f;}
-.mbs-step-footer{border-top:1px solid #e3d8df;margin-top:28px;padding-top:18px;}
-.mbs-step-footer a{background:#f5eff3;border-color:#d8c5d1;}
-@media(max-width:420px){.container{padding:24px 20px 12px!important;}.mbs-reading h2{font-size:22px!important;}.mbs-reading p,.mbs-reading .card p{font-size:16px;line-height:1.75;}.mbs-reading .question,.mbs-reading .highlight,.mbs-reading .note,.mbs-reading .experiment{padding:16px!important;}}
-&lt;/style&gt;&lt;style id=&quot;mbs-two-fonts&quot;&gt;
-@import url(&#x27;https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap&#x27;);
-body,button,input,textarea,select{font-family:&#x27;Montserrat&#x27;,sans-serif!important;}
-h1,.mbs-reading h2{font-family:Georgia,serif!important;}
-h3,.card h2,.eyebrow,.step,.number,.mbs-audio-label,.mbs-step-footer,.mbs-step-footer a,.mbs-step-footer strong{font-family:&#x27;Montserrat&#x27;,sans-serif!important;}
-&lt;/style&gt;&lt;style id=&quot;mbs-readable-articles&quot;&gt;
-html,body{width:100%;max-width:100%;margin:0;overflow-x:hidden;}
-body{font-family:Arial,sans-serif!important;font-size:16px;}
-.container{width:100%!important;max-width:680px!important;min-width:0!important;padding:24px 22px 12px!important;}
-.mbs-reading,.mbs-reading article,.mbs-reading .card{width:100%;max-width:100%;min-width:0;}
-.mbs-reading p,.mbs-reading .card p,.mbs-reading li{font-family:Arial,sans-serif!important;font-size:16px!important;line-height:1.65!important;letter-spacing:0!important;overflow-wrap:break-word;}
-.mbs-reading p,.mbs-reading .card p{margin:0 0 16px!important;}
-.mbs-reading h2{font-family:Georgia,serif!important;font-size:22px!important;line-height:1.35!important;letter-spacing:0!important;margin:28px 0 12px!important;text-wrap:balance;}
-.mbs-reading h3{font-family:Arial,sans-serif!important;font-size:18px!important;line-height:1.4!important;}
-.mbs-page-header h1{font-size:28px!important;line-height:1.3!important;}
-@media(max-width:420px){.container{padding:22px 20px 12px!important;}.mbs-reading h2{font-size:21px!important;}}
-&lt;/style&gt;&lt;style&gt;.mbs-reading .step-number,.mbs-reading .question-number{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;border:1px solid #dbcbd5;background:#f5eff3;color:#79566f;font-family:Arial,sans-serif!important;font-size:13px!important;font-weight:600;line-height:1;margin:0 0 10px!important}.mbs-reading .step-number + h2,.mbs-reading .step-number + h3,.mbs-reading .question-number + h2,.mbs-reading .question-number + h3{margin-top:0!important}&lt;/style&gt;&lt;style&gt;.mbs-reading .mbs-section-number{display:flex;align-items:center;justify-content:center;width:28px;height:28px;border:1px solid #dbcbd5;border-radius:50%;background:#f5eff3;color:#79566f;font:600 13px/1 Arial,sans-serif!important;margin:0 0 10px!important;flex:none}.mbs-reading .mbs-section-number + h2,.mbs-reading .mbs-section-number + h3{margin-top:0!important}&lt;/style&gt;&lt;style&gt;.mbs-reading .mbs-numbered-title{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;align-items:start;margin:26px 0 12px}.mbs-reading .mbs-numbered-title .mbs-section-number{margin:2px 0 0!important}.mbs-reading .mbs-numbered-title h2,.mbs-reading .mbs-numbered-title h3{margin:0!important;min-width:0;line-height:1.35!important;text-wrap:pretty}.mbs-reading .mbs-numbered-title:first-child{margin-top:0}@media(max-width:420px){.mbs-reading .mbs-numbered-title{gap:10px}}&lt;/style&gt;&lt;style id=&quot;compact-audio-spacing&quot;&gt;.mbs-page-header{padding-bottom:12px!important;margin-bottom:14px!important}.mbs-audio-player{margin-top:0!important;padding:16px 18px!important}.mbs-audio-label{margin-bottom:10px!important}&lt;/style&gt;&lt;style id=&quot;mbs-readable-education&quot;&gt;
-@import url(&#x27;https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap&#x27;);
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{font-family:Montserrat,Arial,sans-serif!important;font-size:16px!important;line-height:1.65!important;color:#50404d!important}
-h1,h2,h3,p,li,button,a,label,input,textarea,select,.eyebrow{font-family:Montserrat,Arial,sans-serif!important}
-h1{font-size:clamp(26px,7vw,32px)!important;line-height:1.25!important;font-weight:600!important;overflow-wrap:anywhere}
-h2{font-size:21px!important;line-height:1.35!important;font-weight:600!important}
-h3{font-size:18px!important;line-height:1.4!important;font-weight:600!important}
-p,li{line-height:1.65!important;font-size:16px!important;overflow-wrap:anywhere}
-button,label{font-size:14px!important;line-height:1.45!important}
-input,select,textarea{font-size:16px!important}
-&lt;/style&gt;&lt;/head&gt;
-
-&lt;body&gt;
-
-&lt;main class=&quot;container&quot;&gt;&lt;header class=&quot;mbs-page-header&quot;&gt;&lt;div class=&quot;eyebrow&quot;&gt;MBS Care · Corp · Alimentație&lt;/div&gt;
-
-  &lt;h1&gt;Cum funcționează alimentația în raport cu corpul?&lt;/h1&gt;
-
-  
-
-  &lt;/header&gt;&lt;section class=&quot;mbs-audio-player&quot;&gt;&lt;div class=&quot;mbs-audio-label&quot;&gt;ASCULTĂ MATERIALUL&lt;/div&gt;&lt;audio controls preload=&quot;metadata&quot;&gt;
-    &lt;source src=&quot;alimentatie1.mp3&quot; type=&quot;audio/mpeg&quot;&gt;
-    Browserul tău nu suportă redarea audio.
-  &lt;/source&gt;&lt;/audio&gt;&lt;/section&gt;
-
-  &lt;div class=&quot;mbs-reading&quot;&gt;&lt;article&gt;
-
-    &lt;p&gt;
-      Alimentația nu înseamnă doar calorii sau greutate corporală.
-      Prin alimente, organismul primește &lt;strong&gt;energia și nutrienții&lt;/strong&gt;
-      necesari pentru funcționarea sa.
-    &lt;/p&gt;
-
-    &lt;div class=&quot;mbs-numbered-title&quot;&gt;&lt;span class=&quot;mbs-section-number&quot;&gt;1&lt;/span&gt;&lt;h2&gt;Corpul are nevoie de energie&lt;/h2&gt;
-
-    &lt;/div&gt;&lt;p&gt;
-      Energia din alimente provine în principal din trei macronutrienți:
-    &lt;/p&gt;
-
-    &lt;ul&gt;
-      &lt;li&gt;&lt;strong&gt;carbohidrați&lt;/strong&gt;;&lt;/li&gt;
-      &lt;li&gt;&lt;strong&gt;proteine&lt;/strong&gt;;&lt;/li&gt;
-      &lt;li&gt;&lt;strong&gt;grăsimi&lt;/strong&gt;.&lt;/li&gt;
-    &lt;/ul&gt;
-
-    &lt;p&gt;
-      Fiecare are roluri diferite. Carbohidrații reprezintă o sursă importantă
-      de energie, proteinele furnizează aminoacizi necesari structurii și
-      funcționării organismului, iar grăsimile participă inclusiv la structura
-      celulară și la absorbția vitaminelor liposolubile.
-    &lt;/p&gt;
-
-    &lt;div class=&quot;mbs-numbered-title&quot;&gt;&lt;span class=&quot;mbs-section-number&quot;&gt;2&lt;/span&gt;&lt;h2&gt;Corpul are nevoie și de micronutrienți&lt;/h2&gt;
-
-    &lt;/div&gt;&lt;p&gt;
-      Vitaminele și mineralele nu furnizează energie în același mod ca
-      macronutrienții, dar sunt implicate în numeroase procese ale organismului.
-    &lt;/p&gt;
-
-    &lt;p&gt;
-      De aceea, alimentația nu poate fi privită doar prin întrebarea:
-    &lt;/p&gt;
-
-    &lt;p&gt;&lt;strong&gt;„Câte calorii mănânc?”&lt;/strong&gt;&lt;/p&gt;
-
-    &lt;p&gt;
-      Contează și &lt;strong&gt;ce nutrienți primește corpul prin acele alimente&lt;/strong&gt;.
-    &lt;/p&gt;
-
-    &lt;div class=&quot;mbs-numbered-title&quot;&gt;&lt;span class=&quot;mbs-section-number&quot;&gt;3&lt;/span&gt;&lt;h2&gt;După ce mănânci, începe digestia&lt;/h2&gt;
-
-    &lt;/div&gt;&lt;p&gt;
-      Alimentele sunt descompuse progresiv în componente pe care organismul
-      le poate absorbi și utiliza.
-    &lt;/p&gt;
-
-    &lt;p&gt;
-      Procesul începe din gură și continuă în stomac și intestin.
-    &lt;/p&gt;
-
-    &lt;p&gt;
-      Nutrienții absorbiți pot fi apoi utilizați pentru energie, procese
-      metabolice, întreținerea țesuturilor sau depozitați pentru utilizare ulterioară.
-    &lt;/p&gt;
-
-    &lt;div class=&quot;mbs-numbered-title&quot;&gt;&lt;span class=&quot;mbs-section-number&quot;&gt;4&lt;/span&gt;&lt;h2&gt;Foamea și sațietatea sunt reglate de mai multe semnale&lt;/h2&gt;
-
-    &lt;/div&gt;&lt;p&gt;
-      Decizia de a începe sau de a opri o masă nu depinde de un singur „buton”.
-    &lt;/p&gt;
-
-    &lt;p&gt;
-      Creierul integrează informații despre disponibilitatea energiei,
-      semnale provenite din tractul gastrointestinal, hormoni și alți factori.
-    &lt;/p&gt;
-
-    &lt;p&gt;
-      În același timp, comportamentul alimentar poate fi influențat și de
-      &lt;strong&gt;miros, gust, disponibilitatea alimentelor, obiceiuri, context și starea emoțională&lt;/strong&gt;.
-    &lt;/p&gt;
-
-    &lt;p&gt;
-      De aceea, a mânca nu este întotdeauna sinonim cu a răspunde unei
-      nevoi biologice imediate de energie.
-    &lt;/p&gt;
-
-    &lt;div class=&quot;mbs-numbered-title&quot;&gt;&lt;span class=&quot;mbs-section-number&quot;&gt;5&lt;/span&gt;&lt;h2&gt;Alimentația funcționează ca un ansamblu&lt;/h2&gt;
-
-    &lt;/div&gt;&lt;p&gt;
-      Un singur aliment sau o singură masă nu definește alimentația unei persoane.
-    &lt;/p&gt;
-
-    &lt;p&gt;
-      Contează ceea ce se repetă în timp:
-      &lt;strong&gt;varietatea alimentelor, cantitatea, regularitatea meselor și modul
-      în care acestea se integrează în viața de zi cu zi&lt;/strong&gt;.
-    &lt;/p&gt;
-
-    &lt;p&gt;
-      În &lt;strong&gt;MBS Care&lt;/strong&gt;, înainte să încercăm să schimbăm alimentația,
-      începem prin a înțelege ce îi oferim corpului și cum mâncăm în prezent.
-    &lt;/p&gt;
-
-    &lt;p&gt;
-      &lt;strong&gt;Următorul pas: OBSERV — Cum mănânc eu acum?&lt;/strong&gt;
-    &lt;/p&gt;
-
-  &lt;/article&gt;
-
-  
-
-  
-
-  &lt;/div&gt;&lt;div class=&quot;mbs-step-footer&quot;&gt;&lt;a href=&quot;#&quot; onclick=&quot;parent.openPage(&#x27;foodObserve&#x27;); return false;&quot;&gt;&lt;span&gt;Următorul pas&lt;/span&gt;&lt;strong&gt;OBSERV →&lt;/strong&gt;&lt;/a&gt;&lt;/div&gt;&lt;/main&gt;&lt;script&gt;
-(function(){
-  function resizePage(){
-    const frame=window.frameElement;
-    if(!frame) return;
-    const height=Math.ceil(document.body.getBoundingClientRect().height);
-    if(height&gt;0 &amp;&amp; frame.style.height!==height+&quot;px&quot;) frame.style.height=height+&quot;px&quot;;
-  }
-  window.addEventListener(&quot;load&quot;,resizePage);
-  new ResizeObserver(resizePage).observe(document.body);
-  if(document.fonts) document.fonts.ready.then(resizePage);
-  resizePage();
-})();
-&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;" title="Alimentație" loading="lazy"></iframe></section>
-<section id="foodObserve" class="page sleep-content-page"><button type="button" class="care-return-button" data-page="careFood">‹ Înapoi la Alimentație</button><iframe class="sleep-content-frame" srcdoc="&lt;!DOCTYPE html&gt;&lt;html lang=&quot;ro&quot;&gt;
-&lt;head&gt;&lt;base href=&quot;https://mbs-care-alimentatie.vercel.app/&quot;&gt;
-  &lt;meta charset=&quot;UTF-8&quot;&gt;
-  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
-
-  &lt;title&gt;MBS Care | Cum mănânc eu acum?&lt;/title&gt;
-
-  
-&lt;style&gt;
-*{box-sizing:border-box}body{margin:0;background:#f7f7f5;color:#3d3039;font:17px/1.65 -apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Arial,sans-serif}a{color:#79566f}h1,h2,h3,p{margin:0}h1{font-size:30px;line-height:1.3;font-weight:600}h2{font-size:22px;line-height:1.4;font-weight:600;margin:28px 0 12px}h3{font-size:19px;line-height:1.4;margin:22px 0 10px}p{margin-bottom:16px}ul,ol{padding-left:24px;margin:12px 0 20px}li{margin-bottom:8px}strong{font-weight:600}
-.container{max-width:720px;margin:auto;padding:28px 22px 36px}.mbs-page-header{margin-bottom:26px}.eyebrow{color:#98798f;font-size:13px;letter-spacing:.07em;font-weight:600;margin-bottom:14px}.subtitle{font-size:17px;color:#685761;margin-top:14px;line-height:1.65}
-.mbs-landing .mbs-page-header{text-align:center;margin-bottom:32px}.mbs-landing h1{font:500 clamp(38px,9.5vw,68px)/1.1 Georgia,&quot;Times New Roman&quot;,serif;margin-bottom:18px}.mbs-landing .subtitle{max-width:560px;margin:0 auto}.cards{display:grid;gap:14px}.card{position:relative;display:block;padding:22px;border:1px solid #e9e3e6;border-radius:18px;background:#fff;text-decoration:none;color:inherit}.top{display:flex;align-items:flex-start;gap:14px}.number{width:36px;height:36px;flex:none;display:flex;justify-content:center;align-items:center;border-radius:50%;background:#faf7f9;color:#98798f}.step{font-size:13px;letter-spacing:.07em;font-weight:600;color:#98798f;margin-bottom:7px}.card h2{font-size:21px;line-height:1.4;margin:0;padding-right:12px}.card p{font-size:17px;margin:14px 0 0;color:#685761}.arrow{position:absolute;right:16px;top:26px;font-size:23px;color:#98798f}
-.mbs-reading{text-align:left}.mbs-reading article,.mbs-reading .card{padding:0;margin:0;border:0;border-radius:0;background:none;box-shadow:none}.mbs-reading .card p{margin:0 0 16px;color:inherit}.mbs-reading h2:first-child{margin-top:0}.mbs-reading .step{font:inherit;color:inherit;letter-spacing:0;margin:24px 0}.question,.highlight,.note,.observation,.observe-box,.experiment,.important,.final{margin:22px 0;padding:18px 20px;border-left:3px solid #cdb8c7;background:#f0e8ed;border-radius:0 12px 12px 0}.question-number,.step-number{font-size:13px;font-weight:600;color:#98798f;margin-bottom:6px}.intro{margin-bottom:20px}
-.mbs-audio-player{padding:22px;background:#fff;border:1px solid #e9e3e6;border-radius:22px;margin:0 0 28px}.mbs-audio-label{font-size:14px;font-weight:500;color:#98798f;margin-bottom:16px}audio{display:block;width:100%;height:54px;color-scheme:light}
-.mbs-return-bar{position:sticky;top:0;z-index:10;background:#f7f7f5;border-bottom:1px solid #e9e3e6;padding:10px max(22px,calc((100% - 676px)/2))}.mbs-return-bar button{font:500 13px/1.4 -apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Arial,sans-serif;padding:7px 12px;color:#79566f;background:#faf6f8;border:1px solid #dbcbd5;border-radius:999px;cursor:pointer}.mbs-step-footer{margin-top:28px;padding-top:18px;border-top:1px solid #e9e3e6}.mbs-step-footer a{display:inline-block;font-size:14px;text-decoration:none;color:#79566f;padding:9px 13px;border:1px solid #dbcbd5;border-radius:12px;background:#faf6f8}.mbs-step-footer span{display:block;font-size:12px;color:#685761;margin-bottom:3px}.mbs-step-footer strong{font-size:14px;font-weight:600}footer,.footer{font-size:12px;color:#98798f;margin-top:28px}a:focus-visible,button:focus-visible{outline:2px solid #79566f;outline-offset:3px}@media(max-width:420px){.container{padding:24px 18px 30px}h1{font-size:27px}.card{padding:20px 18px}.card h2{font-size:20px}.mbs-return-bar{padding:10px 18px}}
-&lt;/style&gt;&lt;style&gt;h1{font-size:26px;line-height:1.3}.mbs-landing h1{font-size:clamp(32px,8vw,48px);margin-bottom:16px}.mbs-page-header{margin-bottom:20px}.mbs-landing .mbs-page-header{margin-bottom:24px}.card{padding:18px}.card h2{font-size:19px;line-height:1.4}.card p{font-size:16px;margin-top:10px}.cards{gap:12px}.mbs-audio-player{padding:18px;margin-bottom:22px}.question,.highlight,.note,.observation,.observe-box,.experiment,.important,.final{padding:14px 16px;margin:18px 0}h2{font-size:20px;margin-top:24px}h3{font-size:18px}@media(max-width:420px){h1{font-size:24px}.card{padding:16px}.card h2{font-size:18px}}&lt;/style&gt;&lt;style&gt;.mbs-step-footer{text-align:center;margin-top:24px;padding-top:16px}.mbs-step-footer a{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;max-width:460px;min-height:40px;margin:0 auto;padding:9px 18px;border-radius:12px;line-height:1.35}.mbs-step-footer span{display:inline;font-size:13px;margin:0}.mbs-step-footer strong{display:inline;font-size:14px;white-space:nowrap}@media(max-width:360px){.mbs-step-footer a{gap:8px;padding:9px 12px}.mbs-step-footer span{font-size:12px}.mbs-step-footer strong{font-size:13px}}&lt;/style&gt;&lt;style&gt;.card .top{display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px;align-items:start}.card .top &gt; div{min-width:0}.card h2{font-size:20px!important;line-height:1.4!important;font-weight:600;margin:0!important;padding-right:18px!important;text-wrap:balance;word-break:normal;overflow-wrap:break-word}.card{padding:20px!important}.card .arrow{right:14px;top:27px}.mbs-page-header h1{max-width:100%;text-wrap:balance;overflow-wrap:break-word}@media(max-width:420px){.card h2{font-size:19px!important}.card .top{gap:12px}.card{padding:18px!important}}&lt;/style&gt;&lt;style&gt;body{min-height:0!important}.container{padding-bottom:12px!important}.mbs-step-footer{margin-bottom:0!important;padding-bottom:0!important}&lt;/style&gt;&lt;style id=&quot;mbs-luxury-article&quot;&gt;
-body{background:#fbf9f7;color:#493c45;}
-.container{max-width:710px;padding:30px 26px 16px!important;}
-.mbs-page-header{margin:0 0 28px;padding-bottom:24px;border-bottom:1px solid #e3d8df;}
-.mbs-page-header .eyebrow{font-size:11px;letter-spacing:.15em;color:#98798f;margin-bottom:16px;}
-.mbs-page-header h1{font-family:Georgia,&#x27;Times New Roman&#x27;,serif;font-size:clamp(27px,5vw,34px)!important;font-weight:400;line-height:1.25;letter-spacing:-.015em;text-wrap:balance;color:#493641;}
-.mbs-reading{font-size:17px;line-height:1.8;}
-.mbs-reading p,.mbs-reading .card p{font-size:17px;line-height:1.8;margin:0 0 20px;color:#574b53;}
-.mbs-reading h2{font-family:Georgia,&#x27;Times New Roman&#x27;,serif;font-size:24px!important;font-weight:400;line-height:1.35;letter-spacing:-.01em;margin:34px 0 14px;color:#674e60;text-wrap:balance;}
-.mbs-reading h3{font-size:18px!important;line-height:1.45;font-weight:600;margin:26px 0 12px;color:#674e60;}
-.mbs-reading strong{font-weight:600;color:#493641;}
-.mbs-reading li{margin-bottom:10px;line-height:1.75;}
-.mbs-reading .question,.mbs-reading .highlight,.mbs-reading .note,.mbs-reading .observation,.mbs-reading .observe-box,.mbs-reading .experiment,.mbs-reading .important,.mbs-reading .final{padding:18px 20px!important;margin:24px 0!important;border:1px solid #e3d8df;border-left:2px solid #b49aae;background:#f5eff3;border-radius:4px 14px 14px 4px;box-shadow:none;}
-.mbs-reading .question p:last-child,.mbs-reading .highlight p:last-child,.mbs-reading .note p:last-child,.mbs-reading .experiment p:last-child{margin-bottom:0;}
-.mbs-audio-player{border-color:#e3d8df;border-radius:18px;padding:18px!important;background:#fffdfb;box-shadow:0 4px 16px rgba(94,74,89,.035);}
-.mbs-audio-label{font-size:11px;letter-spacing:.1em;color:#98798f;}
-.mbs-step-footer{border-top:1px solid #e3d8df;margin-top:28px;padding-top:18px;}
-.mbs-step-footer a{background:#f5eff3;border-color:#d8c5d1;}
-@media(max-width:420px){.container{padding:24px 20px 12px!important;}.mbs-reading h2{font-size:22px!important;}.mbs-reading p,.mbs-reading .card p{font-size:16px;line-height:1.75;}.mbs-reading .question,.mbs-reading .highlight,.mbs-reading .note,.mbs-reading .experiment{padding:16px!important;}}
-&lt;/style&gt;&lt;style id=&quot;mbs-two-fonts&quot;&gt;
-@import url(&#x27;https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap&#x27;);
-body,button,input,textarea,select{font-family:&#x27;Montserrat&#x27;,sans-serif!important;}
-h1,.mbs-reading h2{font-family:Georgia,serif!important;}
-h3,.card h2,.eyebrow,.step,.number,.mbs-audio-label,.mbs-step-footer,.mbs-step-footer a,.mbs-step-footer strong{font-family:&#x27;Montserrat&#x27;,sans-serif!important;}
-&lt;/style&gt;&lt;style id=&quot;mbs-readable-articles&quot;&gt;
-html,body{width:100%;max-width:100%;margin:0;overflow-x:hidden;}
-body{font-family:Arial,sans-serif!important;font-size:16px;}
-.container{width:100%!important;max-width:680px!important;min-width:0!important;padding:24px 22px 12px!important;}
-.mbs-reading,.mbs-reading article,.mbs-reading .card{width:100%;max-width:100%;min-width:0;}
-.mbs-reading p,.mbs-reading .card p,.mbs-reading li{font-family:Arial,sans-serif!important;font-size:16px!important;line-height:1.65!important;letter-spacing:0!important;overflow-wrap:break-word;}
-.mbs-reading p,.mbs-reading .card p{margin:0 0 16px!important;}
-.mbs-reading h2{font-family:Georgia,serif!important;font-size:22px!important;line-height:1.35!important;letter-spacing:0!important;margin:28px 0 12px!important;text-wrap:balance;}
-.mbs-reading h3{font-family:Arial,sans-serif!important;font-size:18px!important;line-height:1.4!important;}
-.mbs-page-header h1{font-size:28px!important;line-height:1.3!important;}
-@media(max-width:420px){.container{padding:22px 20px 12px!important;}.mbs-reading h2{font-size:21px!important;}}
-&lt;/style&gt;&lt;style&gt;.mbs-reading .step-number,.mbs-reading .question-number{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;border:1px solid #dbcbd5;background:#f5eff3;color:#79566f;font-family:Arial,sans-serif!important;font-size:13px!important;font-weight:600;line-height:1;margin:0 0 10px!important}.mbs-reading .step-number + h2,.mbs-reading .step-number + h3,.mbs-reading .question-number + h2,.mbs-reading .question-number + h3{margin-top:0!important}&lt;/style&gt;&lt;style&gt;.mbs-reading .mbs-section-number{display:flex;align-items:center;justify-content:center;width:28px;height:28px;border:1px solid #dbcbd5;border-radius:50%;background:#f5eff3;color:#79566f;font:600 13px/1 Arial,sans-serif!important;margin:0 0 10px!important;flex:none}.mbs-reading .mbs-section-number + h2,.mbs-reading .mbs-section-number + h3{margin-top:0!important}&lt;/style&gt;&lt;style&gt;.mbs-reading .mbs-numbered-title{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;align-items:start;margin:26px 0 12px}.mbs-reading .mbs-numbered-title .mbs-section-number{margin:2px 0 0!important}.mbs-reading .mbs-numbered-title h2,.mbs-reading .mbs-numbered-title h3{margin:0!important;min-width:0;line-height:1.35!important;text-wrap:pretty}.mbs-reading .mbs-numbered-title:first-child{margin-top:0}@media(max-width:420px){.mbs-reading .mbs-numbered-title{gap:10px}}&lt;/style&gt;&lt;style id=&quot;compact-audio-spacing&quot;&gt;.mbs-page-header{padding-bottom:12px!important;margin-bottom:14px!important}.mbs-audio-player{margin-top:0!important;padding:16px 18px!important}.mbs-audio-label{margin-bottom:10px!important}&lt;/style&gt;&lt;style id=&quot;mbs-readable-education&quot;&gt;
-@import url(&#x27;https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap&#x27;);
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{font-family:Montserrat,Arial,sans-serif!important;font-size:16px!important;line-height:1.65!important;color:#50404d!important}
-h1,h2,h3,p,li,button,a,label,input,textarea,select,.eyebrow{font-family:Montserrat,Arial,sans-serif!important}
-h1{font-size:clamp(26px,7vw,32px)!important;line-height:1.25!important;font-weight:600!important;overflow-wrap:anywhere}
-h2{font-size:21px!important;line-height:1.35!important;font-weight:600!important}
-h3{font-size:18px!important;line-height:1.4!important;font-weight:600!important}
-p,li{line-height:1.65!important;font-size:16px!important;overflow-wrap:anywhere}
-button,label{font-size:14px!important;line-height:1.45!important}
-input,select,textarea{font-size:16px!important}
-&lt;/style&gt;&lt;/head&gt;
-
-&lt;body&gt;
-
-&lt;main class=&quot;container&quot;&gt;&lt;header class=&quot;mbs-page-header&quot;&gt;&lt;div class=&quot;eyebrow&quot;&gt;MBS Care · Corp · Alimentație&lt;/div&gt;
-
-  &lt;h1&gt;Cum mănânc eu acum?&lt;/h1&gt;
-
-  
-
-  &lt;/header&gt;&lt;section class=&quot;mbs-audio-player&quot;&gt;&lt;div class=&quot;mbs-audio-label&quot;&gt;ASCULTĂ MATERIALUL&lt;/div&gt;&lt;audio controls preload=&quot;metadata&quot;&gt;
-    &lt;source src=&quot;alimentatie2.mp3&quot; type=&quot;audio/mpeg&quot;&gt;
-    Browserul tău nu suportă redarea audio.
-  &lt;/source&gt;&lt;/audio&gt;&lt;/section&gt;
-
-  &lt;div class=&quot;mbs-reading&quot;&gt;&lt;article&gt;
-
-    &lt;p&gt;
-      Acum că ai înțeles rolul alimentației în funcționarea corpului,
-      următorul pas este să observi &lt;strong&gt;cum arată alimentația ta în realitate&lt;/strong&gt;.
-    &lt;/p&gt;
-
-    &lt;p&gt;
-      Nu încerca încă să schimbi ceva. Pentru moment, doar observă.
-    &lt;/p&gt;
-
-    &lt;div class=&quot;mbs-numbered-title&quot;&gt;&lt;span class=&quot;mbs-section-number&quot;&gt;1&lt;/span&gt;&lt;h2&gt;Check-in alimentație&lt;/h2&gt;
-
-    &lt;/div&gt;&lt;p&gt;
-      Gândește-te la ultimele 7 zile:
-    &lt;/p&gt;
-
-    &lt;ol&gt;
-      &lt;li&gt;Câte mese mănânc, de obicei, într-o zi?&lt;/li&gt;
-
-      &lt;li&gt;Orele meselor sunt relativ constante sau diferă mult?&lt;/li&gt;
-
-      &lt;li&gt;Ajung frecvent la masă foarte flămândă?&lt;/li&gt;
-
-      &lt;li&gt;Observ când începe să apară foamea?&lt;/li&gt;
-
-      &lt;li&gt;Observ momentul în care m-am săturat?&lt;/li&gt;
-
-      &lt;li&gt;Continui uneori să mănânc chiar dacă sunt deja sătulă?&lt;/li&gt;
-
-      &lt;li&gt;Cât de variată este alimentația mea?&lt;/li&gt;
-
-      &lt;li&gt;
-        Mesele mele conțin, de obicei, surse de
-        &lt;strong&gt;proteine, carbohidrați, grăsimi și legume/fructe&lt;/strong&gt;?
-      &lt;/li&gt;
-
-      &lt;li&gt;Există momente în care mănânc fără să îmi fie foame?&lt;/li&gt;
-
-      &lt;li&gt;
-        Ce observ că îmi influențează cel mai mult alegerile alimentare:
-        foamea, timpul disponibil, oboseala, emoțiile, mediul, obiceiul?
-      &lt;/li&gt;
-    &lt;/ol&gt;
-
-    &lt;div class=&quot;mbs-numbered-title&quot;&gt;&lt;span class=&quot;mbs-section-number&quot;&gt;2&lt;/span&gt;&lt;h2&gt;Observă timp de 7 zile&lt;/h2&gt;
-
-    &lt;/div&gt;&lt;p&gt;
-      Urmărește câteva lucruri simple:
-    &lt;/p&gt;
-
-    &lt;ul&gt;
-      &lt;li&gt;când mănânci;&lt;/li&gt;
-      &lt;li&gt;ce mănânci;&lt;/li&gt;
-      &lt;li&gt;nivelul foamei înainte de masă;&lt;/li&gt;
-      &lt;li&gt;nivelul sațietății după masă;&lt;/li&gt;
-      &lt;li&gt;cum te simți după ce mănânci;&lt;/li&gt;
-      &lt;li&gt;situațiile în care apare impulsul de a mânca fără foame.&lt;/li&gt;
-    &lt;/ul&gt;
-
-    &lt;p&gt;
-      &lt;strong&gt;Nu judeca și nu încerca să mănânci „perfect” doar pentru că observi.&lt;/strong&gt;
-    &lt;/p&gt;
-
-    &lt;p&gt;
-      Scopul este să vezi mai clar
-      &lt;strong&gt;cum arată relația ta actuală cu alimentația&lt;/strong&gt;.
-    &lt;/p&gt;
-
-    &lt;p&gt;
-      &lt;strong&gt;Următorul pas: SUSȚIN — Cum îmi construiesc o alimentație care mă susține?&lt;/strong&gt;
-    &lt;/p&gt;
-
-  &lt;/article&gt;
-
-  
-
-  
-
-  &lt;/div&gt;&lt;div class=&quot;mbs-step-footer&quot;&gt;&lt;a href=&quot;#&quot; onclick=&quot;parent.openPage(&#x27;foodSupport&#x27;); return false;&quot;&gt;&lt;span&gt;Următorul pas&lt;/span&gt;&lt;strong&gt;SUSȚIN →&lt;/strong&gt;&lt;/a&gt;&lt;/div&gt;&lt;/main&gt;&lt;script&gt;
-(function(){
-  function resizePage(){
-    const frame=window.frameElement;
-    if(!frame) return;
-    const height=Math.ceil(document.body.getBoundingClientRect().height);
-    if(height&gt;0 &amp;&amp; frame.style.height!==height+&quot;px&quot;) frame.style.height=height+&quot;px&quot;;
-  }
-  window.addEventListener(&quot;load&quot;,resizePage);
-  new ResizeObserver(resizePage).observe(document.body);
-  if(document.fonts) document.fonts.ready.then(resizePage);
-  resizePage();
-})();
-&lt;/script&gt;&lt;/body&gt;
-&lt;/html&gt;" title="Alimentație" loading="lazy"></iframe></section>
-<section id="foodSupport" class="page sleep-content-page"><button type="button" class="care-return-button" data-page="careFood">‹ Înapoi la Alimentație</button><iframe class="sleep-content-frame" srcdoc="&lt;!DOCTYPE html&gt;&lt;html lang=&quot;ro&quot;&gt;
-&lt;head&gt;&lt;base href=&quot;https://mbs-care-alimentatie.vercel.app/&quot;&gt;
-  &lt;meta charset=&quot;UTF-8&quot;&gt;
-  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
-
-  &lt;title&gt;MBS Care | Cum îmi construiesc o alimentație care mă susține?&lt;/title&gt;
-
-  
-&lt;style&gt;
-*{box-sizing:border-box}body{margin:0;background:#f7f7f5;color:#3d3039;font:17px/1.65 -apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Arial,sans-serif}a{color:#79566f}h1,h2,h3,p{margin:0}h1{font-size:30px;line-height:1.3;font-weight:600}h2{font-size:22px;line-height:1.4;font-weight:600;margin:28px 0 12px}h3{font-size:19px;line-height:1.4;margin:22px 0 10px}p{margin-bottom:16px}ul,ol{padding-left:24px;margin:12px 0 20px}li{margin-bottom:8px}strong{font-weight:600}
-.container{max-width:720px;margin:auto;padding:28px 22px 36px}.mbs-page-header{margin-bottom:26px}.eyebrow{color:#98798f;font-size:13px;letter-spacing:.07em;font-weight:600;margin-bottom:14px}.subtitle{font-size:17px;color:#685761;margin-top:14px;line-height:1.65}
-.mbs-landing .mbs-page-header{text-align:center;margin-bottom:32px}.mbs-landing h1{font:500 clamp(38px,9.5vw,68px)/1.1 Georgia,&quot;Times New Roman&quot;,serif;margin-bottom:18px}.mbs-landing .subtitle{max-width:560px;margin:0 auto}.cards{display:grid;gap:14px}.card{position:relative;display:block;padding:22px;border:1px solid #e9e3e6;border-radius:18px;background:#fff;text-decoration:none;color:inherit}.top{display:flex;align-items:flex-start;gap:14px}.number{width:36px;height:36px;flex:none;display:flex;justify-content:center;align-items:center;border-radius:50%;background:#faf7f9;color:#98798f}.step{font-size:13px;letter-spacing:.07em;font-weight:600;color:#98798f;margin-bottom:7px}.card h2{font-size:21px;line-height:1.4;margin:0;padding-right:12px}.card p{font-size:17px;margin:14px 0 0;color:#685761}.arrow{position:absolute;right:16px;top:26px;font-size:23px;color:#98798f}
-.mbs-reading{text-align:left}.mbs-reading article,.mbs-reading .card{padding:0;margin:0;border:0;border-radius:0;background:none;box-shadow:none}.mbs-reading .card p{margin:0 0 16px;color:inherit}.mbs-reading h2:first-child{margin-top:0}.mbs-reading .step{font:inherit;color:inherit;letter-spacing:0;margin:24px 0}.question,.highlight,.note,.observation,.observe-box,.experiment,.important,.final{margin:22px 0;padding:18px 20px;border-left:3px solid #cdb8c7;background:#f0e8ed;border-radius:0 12px 12px 0}.question-number,.step-number{font-size:13px;font-weight:600;color:#98798f;margin-bottom:6px}.intro{margin-bottom:20px}
-.mbs-audio-player{padding:22px;background:#fff;border:1px solid #e9e3e6;border-radius:22px;margin:0 0 28px}.mbs-audio-label{font-size:14px;font-weight:500;color:#98798f;margin-bottom:16px}audio{display:block;width:100%;height:54px;color-scheme:light}
-.mbs-return-bar{position:sticky;top:0;z-index:10;background:#f7f7f5;border-bottom:1px solid #e9e3e6;padding:10px max(22px,calc((100% - 676px)/2))}.mbs-return-bar button{font:500 13px/1.4 -apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Arial,sans-serif;padding:7px 12px;color:#79566f;background:#faf6f8;border:1px solid #dbcbd5;border-radius:999px;cursor:pointer}.mbs-step-footer{margin-top:28px;padding-top:18px;border-top:1px solid #e9e3e6}.mbs-step-footer a{display:inline-block;font-size:14px;text-decoration:none;color:#79566f;padding:9px 13px;border:1px solid #dbcbd5;border-radius:12px;background:#faf6f8}.mbs-step-footer span{display:block;font-size:12px;color:#685761;margin-bottom:3px}.mbs-step-footer strong{font-size:14px;font-weight:600}footer,.footer{font-size:12px;color:#98798f;margin-top:28px}a:focus-visible,button:focus-visible{outline:2px solid #79566f;outline-offset:3px}@media(max-width:420px){.container{padding:24px 18px 30px}h1{font-size:27px}.card{padding:20px 18px}.card h2{font-size:20px}.mbs-return-bar{padding:10px 18px}}
-&lt;/style&gt;&lt;style&gt;h1{font-size:26px;line-height:1.3}.mbs-landing h1{font-size:clamp(32px,8vw,48px);margin-bottom:16px}.mbs-page-header{margin-bottom:20px}.mbs-landing .mbs-page-header{margin-bottom:24px}.card{padding:18px}.card h2{font-size:19px;line-height:1.4}.card p{font-size:16px;margin-top:10px}.cards{gap:12px}.mbs-audio-player{padding:18px;margin-bottom:22px}.question,.highlight,.note,.observation,.observe-box,.experiment,.important,.final{padding:14px 16px;margin:18px 0}h2{font-size:20px;margin-top:24px}h3{font-size:18px}@media(max-width:420px){h1{font-size:24px}.card{padding:16px}.card h2{font-size:18px}}&lt;/style&gt;&lt;style&gt;.mbs-step-footer{text-align:center;margin-top:24px;padding-top:16px}.mbs-step-footer a{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;max-width:460px;min-height:40px;margin:0 auto;padding:9px 18px;border-radius:12px;line-height:1.35}.mbs-step-footer span{display:inline;font-size:13px;margin:0}.mbs-step-footer strong{display:inline;font-size:14px;white-space:nowrap}@media(max-width:360px){.mbs-step-footer a{gap:8px;padding:9px 12px}.mbs-step-footer span{font-size:12px}.mbs-step-footer strong{font-size:13px}}&lt;/style&gt;&lt;style&gt;.card .top{display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px;align-items:start}.card .top &gt; div{min-width:0}.card h2{font-size:20px!important;line-height:1.4!important;font-weight:600;margin:0!important;padding-right:18px!important;text-wrap:balance;word-break:normal;overflow-wrap:break-word}.card{padding:20px!important}.card .arrow{right:14px;top:27px}.mbs-page-header h1{max-width:100%;text-wrap:balance;overflow-wrap:break-word}@media(max-width:420px){.card h2{font-size:19px!important}.card .top{gap:12px}.card{padding:18px!important}}&lt;/style&gt;&lt;style&gt;body{min-height:0!important}.container{padding-bottom:12px!important}.mbs-step-footer{margin-bottom:0!important;padding-bottom:0!important}&lt;/style&gt;&lt;style id=&quot;mbs-luxury-article&quot;&gt;
-body{background:#fbf9f7;color:#493c45;}
-.container{max-width:710px;padding:30px 26px 16px!important;}
-.mbs-page-header{margin:0 0 28px;padding-bottom:24px;border-bottom:1px solid #e3d8df;}
-.mbs-page-header .eyebrow{font-size:11px;letter-spacing:.15em;color:#98798f;margin-bottom:16px;}
-.mbs-page-header h1{font-family:Georgia,&#x27;Times New Roman&#x27;,serif;font-size:clamp(27px,5vw,34px)!important;font-weight:400;line-height:1.25;letter-spacing:-.015em;text-wrap:balance;color:#493641;}
-.mbs-reading{font-size:17px;line-height:1.8;}
-.mbs-reading p,.mbs-reading .card p{font-size:17px;line-height:1.8;margin:0 0 20px;color:#574b53;}
-.mbs-reading h2{font-family:Georgia,&#x27;Times New Roman&#x27;,serif;font-size:24px!important;font-weight:400;line-height:1.35;letter-spacing:-.01em;margin:34px 0 14px;color:#674e60;text-wrap:balance;}
-.mbs-reading h3{font-size:18px!important;line-height:1.45;font-weight:600;margin:26px 0 12px;color:#674e60;}
-.mbs-reading strong{font-weight:600;color:#493641;}
-.mbs-reading li{margin-bottom:10px;line-height:1.75;}
-.mbs-reading .question,.mbs-reading .highlight,.mbs-reading .note,.mbs-reading .observation,.mbs-reading .observe-box,.mbs-reading .experiment,.mbs-reading .important,.mbs-reading .final{padding:18px 20px!important;margin:24px 0!important;border:1px solid #e3d8df;border-left:2px solid #b49aae;background:#f5eff3;border-radius:4px 14px 14px 4px;box-shadow:none;}
-.mbs-reading .question p:last-child,.mbs-reading .highlight p:last-child,.mbs-reading .note p:last-child,.mbs-reading .experiment p:last-child{margin-bottom:0;}
-.mbs-audio-player{border-color:#e3d8df;border-radius:18px;padding:18px!important;background:#fffdfb;box-shadow:0 4px 16px rgba(94,74,89,.035);}
-.mbs-audio-label{font-size:11px;letter-spacing:.1em;color:#98798f;}
-.mbs-step-footer{border-top:1px solid #e3d8df;margin-top:28px;padding-top:18px;}
-.mbs-step-footer a{background:#f5eff3;border-color:#d8c5d1;}
-@media(max-width:420px){.container{padding:24px 20px 12px!important;}.mbs-reading h2{font-size:22px!important;}.mbs-reading p,.mbs-reading .card p{font-size:16px;line-height:1.75;}.mbs-reading .question,.mbs-reading .highlight,.mbs-reading .note,.mbs-reading .experiment{padding:16px!important;}}
-&lt;/style&gt;&lt;style id=&quot;mbs-two-fonts&quot;&gt;
-@import url(&#x27;https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap&#x27;);
-body,button,input,textarea,select{font-family:&#x27;Montserrat&#x27;,sans-serif!important;}
-h1,.mbs-reading h2{font-family:Georgia,serif!important;}
-h3,.card h2,.eyebrow,.step,.number,.mbs-audio-label,.mbs-step-footer,.mbs-step-footer a,.mbs-step-footer strong{font-family:&#x27;Montserrat&#x27;,sans-serif!important;}
-&lt;/style&gt;&lt;style id=&quot;mbs-readable-articles&quot;&gt;
-html,body{width:100%;max-width:100%;margin:0;overflow-x:hidden;}
-body{font-family:Arial,sans-serif!important;font-size:16px;}
-.container{width:100%!important;max-width:680px!important;min-width:0!important;padding:24px 22px 12px!important;}
-.mbs-reading,.mbs-reading article,.mbs-reading .card{width:100%;max-width:100%;min-width:0;}
-.mbs-reading p,.mbs-reading .card p,.mbs-reading li{font-family:Arial,sans-serif!important;font-size:16px!important;line-height:1.65!important;letter-spacing:0!important;overflow-wrap:break-word;}
-.mbs-reading p,.mbs-reading .card p{margin:0 0 16px!important;}
-.mbs-reading h2{font-family:Georgia,serif!important;font-size:22px!important;line-height:1.35!important;letter-spacing:0!important;margin:28px 0 12px!important;text-wrap:balance;}
-.mbs-reading h3{font-family:Arial,sans-serif!important;font-size:18px!important;line-height:1.4!important;}
-.mbs-page-header h1{font-size:28px!important;line-height:1.3!important;}
-@media(max-width:420px){.container{padding:22px 20px 12px!important;}.mbs-reading h2{font-size:21px!important;}}
-&lt;/style&gt;&lt;style&gt;.mbs-reading .step-number,.mbs-reading .question-number{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;border:1px solid #dbcbd5;background:#f5eff3;color:#79566f;font-family:Arial,sans-serif!important;font-size:13px!important;font-weight:600;line-height:1;margin:0 0 10px!important}.mbs-reading .step-number + h2,.mbs-reading .step-number + h3,.mbs-reading .question-number + h2,.mbs-reading .question-number + h3{margin-top:0!important}&lt;/style&gt;&lt;style&gt;.mbs-reading .mbs-section-number{display:flex;align-items:center;justify-content:center;width:28px;height:28px;border:1px solid #dbcbd5;border-radius:50%;background:#f5eff3;color:#79566f;font:600 13px/1 Arial,sans-serif!important;margin:0 0 10px!important;flex:none}.mbs-reading .mbs-section-number + h2,.mbs-reading .mbs-section-number + h3{margin-top:0!important}&lt;/style&gt;&lt;style&gt;.mbs-reading .mbs-numbered-title{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;align-items:start;margin:26px 0 12px}.mbs-reading .mbs-numbered-title .mbs-section-number{margin:2px 0 0!important}.mbs-reading .mbs-numbered-title h2,.mbs-reading .mbs-numbered-title h3{margin:0!important;min-width:0;line-height:1.35!important;text-wrap:pretty}.mbs-reading .mbs-numbered-title:first-child{margin-top:0}@media(max-width:420px){.mbs-reading .mbs-numbered-title{gap:10px}}&lt;/style&gt;&lt;style id=&quot;compact-audio-spacing&quot;&gt;.mbs-page-header{padding-bottom:12px!important;margin-bottom:14px!important}.mbs-audio-player{margin-top:0!important;padding:16px 18px!important}.mbs-audio-label{margin-bottom:10px!important}&lt;/style&gt;&lt;style id=&quot;mbs-readable-education&quot;&gt;
-@import url(&#x27;https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap&#x27;);
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{font-family:Montserrat,Arial,sans-serif!important;font-size:16px!important;line-height:1.65!important;color:#50404d!important}
-h1,h2,h3,p,li,button,a,label,input,textarea,select,.eyebrow{font-family:Montserrat,Arial,sans-serif!important}
-h1{font-size:clamp(26px,7vw,32px)!important;line-height:1.25!important;font-weight:600!important;overflow-wrap:anywhere}
-h2{font-size:21px!important;line-height:1.35!important;font-weight:600!important}
-h3{font-size:18px!important;line-height:1.4!important;font-weight:600!important}
-p,li{line-height:1.65!important;font-size:16px!important;overflow-wrap:anywhere}
-button,label{font-size:14px!important;line-height:1.45!important}
-input,select,textarea{font-size:16px!important}
-&lt;/style&gt;&lt;/head&gt;
-
-&lt;body&gt;
-
-&lt;main class=&quot;container&quot;&gt;&lt;header class=&quot;mbs-page-header&quot;&gt;&lt;div class=&quot;eyebrow&quot;&gt;MBS Care · Corp · Alimentație&lt;/div&gt;
-
-  &lt;h1&gt;Cum îmi construiesc o alimentație care mă susține?&lt;/h1&gt;
-
-  
-
-  &lt;/header&gt;&lt;section class=&quot;mbs-audio-player&quot;&gt;&lt;div class=&quot;mbs-audio-label&quot;&gt;ASCULTĂ MATERIALUL&lt;/div&gt;&lt;audio controls preload=&quot;metadata&quot;&gt;
-    &lt;source src=&quot;alimentatie3.mp3&quot; type=&quot;audio/mpeg&quot;&gt;
-    Browserul tău nu suportă redarea audio.
-  &lt;/source&gt;&lt;/audio&gt;&lt;/section&gt;
-
-  &lt;div class=&quot;mbs-reading&quot;&gt;&lt;article&gt;
-
-    &lt;p&gt;
-      Ai înțeles rolul alimentației și ai observat cum mănânci în prezent.
-    &lt;/p&gt;
-
-    &lt;p&gt;
-      Acum poți începe să construiești o alimentație care îi oferă corpului
-      &lt;strong&gt;energie, nutrienți și suficientă regularitate&lt;/strong&gt;.
-    &lt;/p&gt;
-
-    &lt;p&gt;
-      Nu este nevoie să schimbi totul deodată.
-    &lt;/p&gt;
-
-    &lt;div class=&quot;mbs-numbered-title&quot;&gt;&lt;span class=&quot;mbs-section-number&quot;&gt;1&lt;/span&gt;&lt;h2&gt;Construiește mese complete&lt;/h2&gt;
-
-    &lt;/div&gt;&lt;p&gt;
-      Ca reper simplu, încearcă să incluzi în mesele principale:
-    &lt;/p&gt;
-
-    &lt;ul&gt;
-      &lt;li&gt; &lt;strong&gt;legume și/sau fructe&lt;/strong&gt;;&lt;/li&gt;
-      &lt;li&gt; &lt;strong&gt;o sursă de carbohidrați&lt;/strong&gt;;&lt;/li&gt;
-      &lt;li&gt; &lt;strong&gt;o sursă de proteine&lt;/strong&gt;;&lt;/li&gt;
-      &lt;li&gt; &lt;strong&gt;o sursă de grăsimi&lt;/strong&gt;.&lt;/li&gt;
-    &lt;/ul&gt;
-
-    &lt;p&gt;
-      Nu fiecare masă trebuie să arate identic.
-      Important este ansamblul alimentației.
-    &lt;/p&gt;
-
-    &lt;div class=&quot;mbs-numbered-title&quot;&gt;&lt;span class=&quot;mbs-section-number&quot;&gt;2&lt;/span&gt;&lt;h2&gt;Caută varietatea&lt;/h2&gt;
-
-    &lt;/div&gt;&lt;p&gt;
-      Alimente diferite furnizează combinații diferite de nutrienți.
-    &lt;/p&gt;
-
-    &lt;p&gt;
-      În loc să urmărești câteva alimente considerate „perfecte”,
-      construiește varietate între
-      &lt;strong&gt;legume, fructe, cereale, leguminoase, surse de proteine și grăsimi&lt;/strong&gt;.
-    &lt;/p&gt;
-
-    &lt;div class=&quot;mbs-numbered-title&quot;&gt;&lt;span class=&quot;mbs-section-number&quot;&gt;3&lt;/span&gt;&lt;h2&gt;Creează o structură a meselor&lt;/h2&gt;
-
-    &lt;/div&gt;&lt;p&gt;
-      Un program relativ previzibil al meselor poate face alimentația
-      mai ușor de gestionat.
-    &lt;/p&gt;
-
-    &lt;p&gt;
-      Observă ce structură funcționează pentru programul și nevoile tale
-      și încearcă să eviți perioadele foarte lungi fără mâncare dacă acestea
-      te fac să ajungi la masă extrem de flămândă.
-    &lt;/p&gt;
-
-    &lt;div class=&quot;mbs-numbered-title&quot;&gt;&lt;span class=&quot;mbs-section-number&quot;&gt;4&lt;/span&gt;&lt;h2&gt;Învață să observi foamea și sațietatea&lt;/h2&gt;
-
-    &lt;/div&gt;&lt;p&gt;
-      Înainte să mănânci, întreabă-te:
-    &lt;/p&gt;
-
-    &lt;p&gt;
-      &lt;strong&gt;„Cât de foame îmi este?”&lt;/strong&gt;
-    &lt;/p&gt;
-
-    &lt;p&gt;
-      În timpul mesei, observă:
-    &lt;/p&gt;
-
-    &lt;p&gt;
-      &lt;strong&gt;„Cum se schimbă foamea pe măsură ce mănânc?”&lt;/strong&gt;
-    &lt;/p&gt;
-
-    &lt;p&gt;
-      Scopul nu este să controlezi perfect aceste semnale,
-      ci să începi să le recunoști.
-    &lt;/p&gt;
-
-    &lt;div class=&quot;mbs-numbered-title&quot;&gt;&lt;span class=&quot;mbs-section-number&quot;&gt;5&lt;/span&gt;&lt;h2&gt;Privește și contextul în care mănânci&lt;/h2&gt;
-
-    &lt;/div&gt;&lt;p&gt;
-      Alimentația nu este influențată doar de foame.
-    &lt;/p&gt;
-
-    &lt;p&gt;
-      Oboseala, stresul, emoțiile, disponibilitatea alimentelor,
-      timpul și obiceiurile pot modifica ceea ce și cât mâncăm.
-    &lt;/p&gt;
-
-    &lt;p&gt;
-      Observarea acestor contexte te ajută să diferențiezi mai bine
-      &lt;strong&gt;nevoia corpului de hrană&lt;/strong&gt; de alți factori care
-      declanșează comportamentul alimentar.
-    &lt;/p&gt;
-
-    &lt;div class=&quot;mbs-numbered-title&quot;&gt;&lt;span class=&quot;mbs-section-number&quot;&gt;6&lt;/span&gt;&lt;h2&gt;Nu împărți alimentele în „bune” și „rele”&lt;/h2&gt;
-
-    &lt;/div&gt;&lt;p&gt;
-      Un singur aliment nu definește calitatea întregii alimentații.
-    &lt;/p&gt;
-
-    &lt;p&gt;
-      Privește alimentația ca pe un
-      &lt;strong&gt;model construit în timp&lt;/strong&gt;, nu ca pe o succesiune
-      de mese perfecte sau greșite.
-    &lt;/p&gt;
-
-    &lt;div class=&quot;mbs-numbered-title&quot;&gt;&lt;span class=&quot;mbs-section-number&quot;&gt;7&lt;/span&gt;&lt;h2&gt;Experimentul tău de 14 zile&lt;/h2&gt;
-
-    &lt;/div&gt;&lt;p&gt;
-      Privește ceea ce ai observat în etapa anterioară și alege
-      &lt;strong&gt;1–2 lucruri&lt;/strong&gt; pe care vrei să le susții.
-    &lt;/p&gt;
-
-    &lt;p&gt;
-      De exemplu: structura meselor, varietatea, compoziția farfuriei
-      sau observarea foamei și sațietății.
-    &lt;/p&gt;
-
-    &lt;p&gt;
-      Păstrează-le timp de 14 zile și observă:
-    &lt;/p&gt;
-
-    &lt;ul&gt;
-      &lt;li&gt;Cum este foamea mea?&lt;/li&gt;
-      &lt;li&gt;Cum mă simt după mese?&lt;/li&gt;
-      &lt;li&gt;Cum este energia mea?&lt;/li&gt;
-      &lt;li&gt;Ce devine mai ușor?&lt;/li&gt;
-      &lt;li&gt;Ce este încă dificil?&lt;/li&gt;
-    &lt;/ul&gt;
-
-    &lt;p&gt;
-      La final întreabă-te:
-    &lt;/p&gt;
-
-    &lt;p&gt;
-      &lt;strong&gt;Ce s-a schimbat?&lt;/strong&gt;
-    &lt;/p&gt;
-
-    &lt;p&gt;
-      Nu urmărim o alimentație „perfectă”.
-    &lt;/p&gt;
-
-    &lt;p&gt;
-      Construim treptat o alimentație
-      &lt;strong&gt;suficientă, variată și sustenabilă&lt;/strong&gt;,
-      care susține corpul și poate fi integrată în viața reală.
-    &lt;/p&gt;
-
-  &lt;/article&gt;
-
-  
-
-  &lt;/div&gt;&lt;div class=&quot;mbs-step-footer&quot;&gt;&lt;a href=&quot;#&quot; onclick=&quot;parent.openPage(&#x27;careFood&#x27;); return false;&quot;&gt;&lt;span&gt;Ai parcurs cele trei direcții&lt;/span&gt;&lt;strong&gt;Revino la Alimentație →&lt;/strong&gt;&lt;/a&gt;&lt;/div&gt;&lt;/main&gt;&lt;script&gt;
-(function(){
-  function resizePage(){
-    const frame=window.frameElement;
-    if(!frame) return;
-    const height=Math.ceil(document.body.getBoundingClientRect().height);
-    if(height&gt;0 &amp;&amp; frame.style.height!==height+&quot;px&quot;) frame.style.height=height+&quot;px&quot;;
-  }
-  window.addEventListener(&quot;load&quot;,resizePage);
-  new ResizeObserver(resizePage).observe(document.body);
-  if(document.fonts) document.fonts.ready.then(resizePage);
-  resizePage();
-})();
-&lt;/script&gt;&lt;/body&gt;
-&lt;/html&gt;" title="Alimentație" loading="lazy"></iframe></section>
 <section id="careWater" class="page sleep-content-page"><button type="button" class="care-return-button" data-page="careBody">‹ Înapoi la Corp</button><iframe class="sleep-content-frame" srcdoc="&lt;!DOCTYPE html&gt;&lt;html lang=&quot;ro&quot;&gt;
 &lt;head&gt;&lt;base href=&quot;https://mbs-care-hidratare.vercel.app/&quot;&gt;
   &lt;meta charset=&quot;UTF-8&quot;&gt;
@@ -12677,7 +12124,7 @@ function orientationView(){
  <h1>Cum folosesc această secțiune?</h1><p class="f-orient-intro">Logica secțiunii Alimentație MBS® este trecerea de la înțelegere la aplicare, organizare și autoobservare. Nu primești pur și simplu un meniu alimentar, ci instrumentele prin care îți poți construi propria alimentație.</p>
  <div class="f-orient-summary"><h3>Firul logic</h3><svg class="f-journey-circle" viewBox="0 0 360 330" role="img" aria-label="Înțeleg, cunosc, aleg, organizez, aplic, observ, adaptez, apoi revin la înțelegere."><defs><marker id="f-cycle-arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#987c90"/></marker></defs><path d="M201.7 72.5 A95 95 0 0 1 238.8 90.4" fill="none" stroke="#987c90" stroke-width="1.7" marker-end="url(#f-cycle-arrow)"/><path d="M265.8 124.3 A95 95 0 0 1 275.0 164.5" fill="none" stroke="#987c90" stroke-width="1.7" marker-end="url(#f-cycle-arrow)"/><path d="M265.4 206.7 A95 95 0 0 1 239.6 238.9" fill="none" stroke="#987c90" stroke-width="1.7" marker-end="url(#f-cycle-arrow)"/><path d="M200.6 257.7 A95 95 0 0 1 159.4 257.7" fill="none" stroke="#987c90" stroke-width="1.7" marker-end="url(#f-cycle-arrow)"/><path d="M120.4 238.9 A95 95 0 0 1 94.6 206.7" fill="none" stroke="#987c90" stroke-width="1.7" marker-end="url(#f-cycle-arrow)"/><path d="M85.0 164.5 A95 95 0 0 1 94.2 124.3" fill="none" stroke="#987c90" stroke-width="1.7" marker-end="url(#f-cycle-arrow)"/><path d="M121.2 90.4 A95 95 0 0 1 158.3 72.5" fill="none" stroke="#987c90" stroke-width="1.7" marker-end="url(#f-cycle-arrow)"/><circle cx="180" cy="165" r="49" fill="#efe8ec"/><text x="180" y="159" text-anchor="middle" font-size="13" font-weight="600" fill="#50404d">Autonomie</text><text x="180" y="176" text-anchor="middle" font-size="13" font-weight="600" fill="#50404d">alimentară</text><rect x="141.0" y="31.0" width="78" height="32" rx="10" fill="#efe8ec"/><text x="180.0" y="51.8" text-anchor="middle" font-size="13.5" font-weight="600" fill="#50404d">Înțeleg</text><rect x="233.3" y="75.4" width="78" height="32" rx="10" fill="#efe8ec"/><text x="272.3" y="96.2" text-anchor="middle" font-size="13.5" font-weight="600" fill="#50404d">Cunosc</text><rect x="256.0" y="175.3" width="78" height="32" rx="10" fill="#efe8ec"/><text x="295.0" y="196.1" text-anchor="middle" font-size="13.5" font-weight="600" fill="#50404d">Aleg</text><rect x="187.2" y="255.3" width="88" height="32" rx="10" fill="#efe8ec"/><text x="231.2" y="276.1" text-anchor="middle" font-size="13.5" font-weight="600" fill="#50404d">Organizez</text><rect x="89.8" y="255.3" width="78" height="32" rx="10" fill="#efe8ec"/><text x="128.8" y="276.1" text-anchor="middle" font-size="13.5" font-weight="600" fill="#50404d">Aplic</text><rect x="26.0" y="175.3" width="78" height="32" rx="10" fill="#efe8ec"/><text x="65.0" y="196.1" text-anchor="middle" font-size="13.5" font-weight="600" fill="#50404d">Observ</text><rect x="48.7" y="75.4" width="78" height="32" rx="10" fill="#dfcedd"/><text x="87.7" y="96.2" text-anchor="middle" font-size="13.5" font-weight="600" fill="#50404d">Adaptez</text></svg><p>Un proces circular, nu un program liniar obligatoriu.</p></div>
  ${intro('01','Descoperă','Înțeleg relația mea cu alimentația.')}
- <div class="f-orient-card">${link('Înțelegere','Descoperă procesele care influențează comportamentul alimentar.','book','education:foodUnderstand')}${link('Autoobservare','Învață să recunoști propriile senzații, reacții și nevoi.','eye','education:foodObserve')}${link('Susținere','Explorează practici pe care le poți integra în viața cotidiană.','heart','education:foodSupport')}</div>
+ <div class="f-orient-card">${link('Înțeleg','Descoperă procesele care influențează comportamentul alimentar.','book','go:understand')}${link('Observ','Învață să recunoști propriile senzații, reacții și nevoi.','eye','go:observe')}${link('Susțin','Explorează practici pe care le poți integra în viața cotidiană.','heart','go:support')}</div>
  ${conn('De la înțelegere la cunoaștere')}
  ${intro('02','Repere alimentare','Înțeleg din ce poate fi alcătuită o masă.')}
  <div class="f-orient-card">${btn(plate+'<span class="f-orient-copy"><strong>Ghidul farfuriei sănătoase</strong><span>Descoperă structura orientativă a unei mese echilibrate și rolul fiecărei categorii alimentare.</span></span>'+icon('right'),'go:guide','f-orient-link')}${link('Biblioteca de ingrediente','Explorează exemple de proteine, carbohidrați, grăsimi, legume, verdețuri și fructe.','leaf','go:library')}</div>
@@ -12698,27 +12145,31 @@ function orientationView(){
  ${conn('De la pregătire la aplicare')}
  <div class="f-orient-final">${icon('plate')}<strong>Consumul meselor</strong><p>Pun în practică ceea ce am organizat.</p></div>
  ${conn('De la experiență la observație')}
- ${intro('05','Autoobservare','Observ cum mă simt, ce funcționează pentru mine și ce nevoi am.')}
+ ${intro('05','Observ','Observ cum mă simt, ce funcționează pentru mine și ce nevoi am.')}
  ${link('Jurnal alimentar','Un spațiu în care poți observa nu doar ce mănânci, ci și cum te simți, ce senzații apar și ce influențează alegerile tale alimentare. Îl poți utiliza independent de celelalte instrumente, în orice moment.','note','go:journal')}
  <div class="f-orient-summary f-journey-loop"><strong>↻ Adaptez</strong><p>Adaptez alegerile viitoare în baza propriilor observații.</p><span>Revin oricând la alegeri, planificare sau înțelegere.</span></div>
  <div class="f-orient-heading"><h2>Instrumente transversale</h2><p>Le pot folosi independent, fără să parcurg etapele în ordine.</p></div>
  ${link('Astăzi','Punctul tău de acces rapid la mesele zilei. Consultă ce ai planificat sau adaugă o masă direct, fără să parcurgi toate instrumentele.','sunrise','go:today','f-orient-tint')}
 
- ${link('Jurnal alimentar','Autoobservare în orice moment al procesului.','note','go:journal','f-orient-tint')}
+ ${link('Jurnal alimentar','Observ și notez, în orice moment al procesului.','note','go:journal','f-orient-tint')}
  ${link('Catalog de rețete','O resursă disponibilă atât pentru construirea meselor, cât și pentru planificarea lor.','book','go:catalog')}
  <div class="f-orient-heading"><h2>Ce dezvolt la fiecare etapă?</h2></div>
- <div class="f-orient-summary f-journey-capacity">${[['Descoperă','Înțelegere'],['Repere alimentare','Cunoaștere'],['Construiește-ți mesele','Autonomie în alegeri'],['Organizează-ți alimentația','Organizare practică'],['Autoobservare','Conștientizare și adaptare']].map(([t,d])=>'<div><strong>'+t+'</strong><span>'+d+'</span></div>').join('')}</div>
+ <div class="f-orient-summary f-journey-capacity">${[['Descoperă','Înțelegere'],['Repere alimentare','Cunoaștere'],['Construiește-ți mesele','Autonomie în alegeri'],['Organizează-ți alimentația','Organizare practică'],['Observ','Conștientizare și adaptare']].map(([t,d])=>'<div><strong>'+t+'</strong><span>'+d+'</span></div>').join('')}</div>
  <div class="f-orient-end">${icon('heart')}<h3>În ritmul tău</h3><p>Nu trebuie să parcurgi toate etapele și nici să utilizezi toate instrumentele zilnic. Poți începe de oriunde, în funcție de ceea ce ai nevoie în acel moment.</p><p>Scopul este să îți simplifici relația cu alimentația, nu să creezi un nou sistem de obligații.</p><p><strong>Obiectivul final:</strong> să îți dezvolți autonomia în alimentație, nu dependența de aplicație, de meniuri prestabilite sau de reguli externe.</p></div></div>`;
 }
 
-function homeView(){return title('Alimentație')+btn('<span class="f-help-mark" aria-hidden="true">?</span><span>Cum folosesc această secțiune?</span>'+icon('right'),'go:orientation','f-help-link')+thumb('hero','f-hero')+sub('Înțelege, construiește și organizează mesele care te susțin.')+card(nextArrow('Descoperă','Înțelegere și practică','book','go:discover'),'f-discover-home')+homeTodayView()+`<section class="f-home-group f-reference"><div class="f-group-heading">Repere alimentare</div>${card(nextArrow('Ghidul farfuriei sănătoase','Înțelege structura unei mese echilibrate','plate','go:guide')+line+nextArrow('Biblioteca de ingrediente','Explorează sursele alimentare','leaf','go:library'))}</section><section class="f-home-group f-create"><div class="f-group-heading">Construiește-ți mesele</div><div class="f-grid">${btn(icon('plate')+'<h3>Din ingrediente</h3>'+sub('Construiește-ți farfuria'),'newplate','f-tile')}${btn(icon('book')+'<h3>Dintr-o rețetă</h3>'+sub('Alege și completează preparatul'),'go:catalog','f-tile')}</div>${card(nextArrow('Mesele mele','Combinațiile tale salvate','bookmark','go:meals'),'f-saved-meals')}</section>`+`<section class="f-home-group f-home-catalog"><div class="f-group-heading">Catalog de rețete</div>${catalogCategories()}</section><section class="f-home-group"><div class="f-group-heading">Organizează-ți alimentația</div><div class="f-card f-cream f-organization-flow">${[['01','Planificator','Alege mesele manual sau cu generatorul','calendar','plan'],['02','Cumpărături','Lista ingredientelor din planificator','bag','shopping'],['03','Meal Prep','Pregătește mesele planificate în avans','pot','prep']].map((x,i)=>btn(row(`<span class="f-flow-number">${x[0]}</span>`+grow(`<h3>${x[1]}</h3>${sub(x[2])}`)+icon(x[3])+icon('right')),'go:'+x[4],'f-plain f-flow-step','style="width:100%"')+(i<2?'<div class="f-flow-connector" aria-hidden="true"><span></span></div>':'')).join('')}</div></section><section class="f-home-group"><div class="f-group-heading">Autoobservare</div>${card(nextArrow('Jurnal alimentar','Observațiile tale personale','note','go:journal'))}</section><section class="f-home-group f-data-tools"><div class="f-group-heading">Datele mele</div>${card(nextArrow('Salvare și restaurare','Păstrează o copie a planificărilor și a jurnalului','bookmark','go:backup'))}</section>`}
+function homeView(){return title('Alimentație')+btn('<span class="f-help-mark" aria-hidden="true">?</span><span>Cum folosesc această secțiune?</span>'+icon('right'),'go:orientation','f-help-link')+thumb('hero','f-hero')+sub('Alege conștient, planifică simplu, mănâncă liniștit.')+btn('<span class="f-intro-kicker">ÎNCEPE AICI</span><span class="f-intro-row">'+icon('book')+'<span class="f-intro-copy"><strong>Descoperă</strong><span>Înțeleg, observ, susțin</span></span>'+icon('right')+'</span>','go:discover','f-plain f-intro-home')+homeTodayView()+`<section class="f-home-group f-reference"><div class="f-group-heading">Repere alimentare</div>${card(nextArrow('Ghidul farfuriei sănătoase','Înțelege structura unei mese echilibrate','plate','go:guide')+line+nextArrow('Biblioteca de ingrediente','Explorează sursele alimentare','leaf','go:library'))}</section><section class="f-home-group f-create"><div class="f-group-heading">Construiește-ți mesele</div><div class="f-grid">${btn(icon('plate')+'<h3>Din ingrediente</h3>'+sub('Construiește-ți farfuria'),'newplate','f-tile')}${btn(icon('book')+'<h3>Dintr-o rețetă</h3>'+sub('Alege și completează preparatul'),'go:catalog','f-tile')}</div><div class="f-recipe-pick"><div class="f-sub f-pick-label">Dintr-o rețetă · alege masa</div>${catalogCategories()}</div>${card(nextArrow('Mesele mele','Combinațiile tale salvate','bookmark','go:meals'),'f-saved-meals')}</section>`+`<section class="f-home-group"><div class="f-group-heading">Organizează-ți alimentația</div><div class="f-card f-cream f-organization-flow">${[['01','Planificator','Alege mesele manual sau cu generatorul','calendar','plan'],['02','Cumpărături','Lista ingredientelor din planificator','bag','shopping'],['03','Meal Prep','Pregătește mesele planificate în avans','pot','prep']].map((x,i)=>btn(row(icon(x[3])+grow(`<h3>${x[1]}</h3>${sub(x[2])}`)+icon('right')),'go:'+x[4],'f-plain f-flow-step','style="width:100%"')+(i<2?'<div class="f-flow-connector" aria-hidden="true"><span></span></div>':'')).join('')}</div>${btn('<span class="f-jt-icon">'+icon('note')+'</span><span class="f-jt-copy"><small>OBSERV ȘI ADAPTEZ</small><strong>Jurnal alimentar</strong><span>Notează ce observi după mese</span></span>'+icon('right'),'go:journal','f-plain f-journal-tool')}</section><section class="f-home-group f-data-tools"><div class="f-group-heading">Datele mele</div>${card(nextArrow('Salvare și restaurare','Păstrează o copie a planificărilor și a jurnalului','bookmark','go:backup'))}</section>`}
 
-const ORIGINAL_DISCOVER_HTML="\u003c!DOCTYPE html>\u003chtml lang=\"ro\">\n\u003chead>\u003cbase href=\"https://mbs-care-alimentatie.vercel.app/\">\n  \u003cmeta charset=\"UTF-8\">\n  \u003cmeta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\n  \u003ctitle>MBS Care | Alimenta\u021bie\u003c/title>\n  \u003cmeta name=\"description\" content=\"MBS Care | Corp \u2014 \u00cen\u021belege, observ\u0103 \u0219i sus\u021bine alimenta\u021bia.\">\n\n  \n\u003cstyle>\n*{box-sizing:border-box}body{margin:0;background:#f7f7f5;color:#3d3039;font:17px/1.65 -apple-system,BlinkMacSystemFont,\"Segoe UI\",Arial,sans-serif}a{color:#79566f}h1,h2,h3,p{margin:0}h1{font-size:30px;line-height:1.3;font-weight:600}h2{font-size:22px;line-height:1.4;font-weight:600;margin:28px 0 12px}h3{font-size:19px;line-height:1.4;margin:22px 0 10px}p{margin-bottom:16px}ul,ol{padding-left:24px;margin:12px 0 20px}li{margin-bottom:8px}strong{font-weight:600}\n.container{max-width:720px;margin:auto;padding:28px 22px 36px}.mbs-page-header{margin-bottom:26px}.eyebrow{color:#98798f;font-size:13px;letter-spacing:.07em;font-weight:600;margin-bottom:14px}.subtitle{font-size:17px;color:#685761;margin-top:14px;line-height:1.65}\n.mbs-landing .mbs-page-header{text-align:center;margin-bottom:32px}.mbs-landing h1{font:500 clamp(38px,9.5vw,68px)/1.1 Georgia,\"Times New Roman\",serif;margin-bottom:18px}.mbs-landing .subtitle{max-width:560px;margin:0 auto}.cards{display:grid;gap:14px}.card{position:relative;display:block;padding:22px;border:1px solid #e9e3e6;border-radius:18px;background:#fff;text-decoration:none;color:inherit}.top{display:flex;align-items:flex-start;gap:14px}.number{width:36px;height:36px;flex:none;display:flex;justify-content:center;align-items:center;border-radius:50%;background:#faf7f9;color:#98798f}.step{font-size:13px;letter-spacing:.07em;font-weight:600;color:#98798f;margin-bottom:7px}.card h2{font-size:21px;line-height:1.4;margin:0;padding-right:12px}.card p{font-size:17px;margin:14px 0 0;color:#685761}.arrow{position:absolute;right:16px;top:26px;font-size:23px;color:#98798f}\n.mbs-reading{text-align:left}.mbs-reading article,.mbs-reading .card{padding:0;margin:0;border:0;border-radius:0;background:none;box-shadow:none}.mbs-reading .card p{margin:0 0 16px;color:inherit}.mbs-reading h2:first-child{margin-top:0}.mbs-reading .step{font:inherit;color:inherit;letter-spacing:0;margin:24px 0}.question,.highlight,.note,.observation,.observe-box,.experiment,.important,.final{margin:22px 0;padding:18px 20px;border-left:3px solid #cdb8c7;background:#f0e8ed;border-radius:0 12px 12px 0}.question-number,.step-number{font-size:13px;font-weight:600;color:#98798f;margin-bottom:6px}.intro{margin-bottom:20px}\n.mbs-audio-player{padding:22px;background:#fff;border:1px solid #e9e3e6;border-radius:22px;margin:0 0 28px}.mbs-audio-label{font-size:14px;font-weight:500;color:#98798f;margin-bottom:16px}audio{display:block;width:100%;height:54px;color-scheme:light}\n.mbs-return-bar{position:sticky;top:0;z-index:10;background:#f7f7f5;border-bottom:1px solid #e9e3e6;padding:10px max(22px,calc((100% - 676px)/2))}.mbs-return-bar button{font:500 13px/1.4 -apple-system,BlinkMacSystemFont,\"Segoe UI\",Arial,sans-serif;padding:7px 12px;color:#79566f;background:#faf6f8;border:1px solid #dbcbd5;border-radius:999px;cursor:pointer}.mbs-step-footer{margin-top:28px;padding-top:18px;border-top:1px solid #e9e3e6}.mbs-step-footer a{display:inline-block;font-size:14px;text-decoration:none;color:#79566f;padding:9px 13px;border:1px solid #dbcbd5;border-radius:12px;background:#faf6f8}.mbs-step-footer span{display:block;font-size:12px;color:#685761;margin-bottom:3px}.mbs-step-footer strong{font-size:14px;font-weight:600}footer,.footer{font-size:12px;color:#98798f;margin-top:28px}a:focus-visible,button:focus-visible{outline:2px solid #79566f;outline-offset:3px}@media(max-width:420px){.container{padding:24px 18px 30px}h1{font-size:27px}.card{padding:20px 18px}.card h2{font-size:20px}.mbs-return-bar{padding:10px 18px}}\n\u003c/style>\u003cstyle>h1{font-size:26px;line-height:1.3}.mbs-landing h1{font-size:clamp(32px,8vw,48px);margin-bottom:16px}.mbs-page-header{margin-bottom:20px}.mbs-landing .mbs-page-header{margin-bottom:24px}.card{padding:18px}.card h2{font-size:19px;line-height:1.4}.card p{font-size:16px;margin-top:10px}.cards{gap:12px}.mbs-audio-player{padding:18px;margin-bottom:22px}.question,.highlight,.note,.observation,.observe-box,.experiment,.important,.final{padding:14px 16px;margin:18px 0}h2{font-size:20px;margin-top:24px}h3{font-size:18px}@media(max-width:420px){h1{font-size:24px}.card{padding:16px}.card h2{font-size:18px}}\u003c/style>\u003cstyle>.card .top{display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px;align-items:start}.card .top > div{min-width:0}.card h2{font-size:20px!important;line-height:1.4!important;font-weight:600;margin:0!important;padding-right:18px!important;text-wrap:balance;word-break:normal;overflow-wrap:break-word}.card{padding:20px!important}.card .arrow{right:14px;top:27px}.mbs-page-header h1{max-width:100%;text-wrap:balance;overflow-wrap:break-word}@media(max-width:420px){.card h2{font-size:19px!important}.card .top{gap:12px}.card{padding:18px!important}}\u003c/style>\u003cstyle>body{min-height:0!important}.container{padding-bottom:12px!important}.mbs-step-footer{margin-bottom:0!important;padding-bottom:0!important}\u003c/style>\u003cstyle id=\"mbs-two-fonts\">\n@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');\nbody,button,input,textarea,select{font-family:'Montserrat',sans-serif!important;}\nh1,.mbs-reading h2{font-family:Georgia,serif!important;}\nh3,.card h2,.eyebrow,.step,.number,.mbs-audio-label,.mbs-step-footer,.mbs-step-footer a,.mbs-step-footer strong{font-family:'Montserrat',sans-serif!important;}\n\u003c/style>\u003cstyle>.card{padding:16px 18px!important;border-radius:16px!important}.cards{gap:12px!important}.card h2{font-family:Arial,sans-serif!important;font-size:18px!important;line-height:1.4!important}.card p{font-family:Arial,sans-serif!important;font-size:15px!important;line-height:1.55!important;margin:10px 0 0!important}.card .step{font-family:Arial,sans-serif!important;font-size:11px!important;margin-bottom:5px!important}.card .number{width:30px!important;height:30px!important;font-size:14px!important}.card .top{grid-template-columns:30px minmax(0,1fr)!important;gap:10px!important}.card .arrow{font-size:20px!important;right:12px!important}@media(max-width:360px){.card h2{font-size:17px!important}.card{padding:15px 16px!important}}\u003c/style>\u003cstyle id=\"mbs-readable-education\">\n@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');\nhtml{-webkit-text-size-adjust:100%;text-size-adjust:100%}\nbody{font-family:Montserrat,Arial,sans-serif!important;font-size:16px!important;line-height:1.65!important;color:#50404d!important}\nh1,h2,h3,p,li,button,a,label,input,textarea,select,.eyebrow{font-family:Montserrat,Arial,sans-serif!important}\nh1{font-size:clamp(26px,7vw,32px)!important;line-height:1.25!important;font-weight:600!important;overflow-wrap:anywhere}\nh2{font-size:21px!important;line-height:1.35!important;font-weight:600!important}\nh3{font-size:18px!important;line-height:1.4!important;font-weight:600!important}\np,li{line-height:1.65!important;font-size:16px!important;overflow-wrap:anywhere}\nbutton,label{font-size:14px!important;line-height:1.45!important}\ninput,select,textarea{font-size:16px!important}\n\u003c/style>\u003c/head>\n\n\u003cbody class=\"mbs-landing\">\u003cmain class=\"container\">\u003cheader class=\"mbs-page-header\">\u003cdiv class=\"eyebrow\">MBS Care \u00b7 Corp\u003c/div>\n\n      \u003ch1>ALIMENTA\u021aIE\u003c/h1>\n\n      \u003cp class=\"subtitle\">\n        \u00cen\u021belege rolul alimenta\u021biei \u00een func\u021bionarea corpului,\n        observ\u0103 cum m\u0103n\u00e2nci \u00een prezent \u0219i construie\u0219te\n        o alimenta\u021bie care te sus\u021bine.\n      \u003c/p>\n    \u003c/header>\u003cdiv class=\"cards\">\u003ca class=\"card\" href=\"#\" onclick=\"parent.openPage('foodUnderstand'); return false;\">\u003cdiv class=\"top\">\u003cdiv class=\"number\">1\u003c/div>\u003cdiv>\u003cdiv class=\"step\">\u00ceN\u021aELEG\u003c/div>\u003ch2>Cum func\u021bioneaz\u0103 alimenta\u021bia \u00een raport cu corpul?\u003c/h2>\u003c/div>\u003c/div>\u003cp>\u00cen\u021belege rolul energiei, nutrien\u021bilor, digestiei, foamei \u0219i sa\u021biet\u0103\u021bii.\u003c/p>\u003cspan class=\"arrow\" aria-hidden=\"true\">\u203a\u003c/span>\u003c/a>\n\n      \u003ca class=\"card\" href=\"#\" onclick=\"parent.openPage('foodObserve'); return false;\">\u003cdiv class=\"top\">\u003cdiv class=\"number\">2\u003c/div>\u003cdiv>\u003cdiv class=\"step\">OBSERV\u003c/div>\u003ch2>Cum m\u0103n\u00e2nc eu acum?\u003c/h2>\u003c/div>\u003c/div>\u003cp>Observ\u0103 structura meselor, semnalele corpului \u0219i contextul \u00een care m\u0103n\u00e2nci.\u003c/p>\u003cspan class=\"arrow\" aria-hidden=\"true\">\u203a\u003c/span>\u003c/a>\n\n      \u003ca class=\"card\" href=\"#\" onclick=\"parent.openPage('foodSupport'); return false;\">\u003cdiv class=\"top\">\u003cdiv class=\"number\">3\u003c/div>\u003cdiv>\u003cdiv class=\"step\">SUS\u021aIN\u003c/div>\u003ch2>Cum \u00eemi construiesc o alimenta\u021bie care m\u0103 sus\u021bine?\u003c/h2>\u003c/div>\u003c/div>\u003cp>Construie\u0219te treptat o alimenta\u021bie suficient\u0103, variat\u0103 \u0219i sustenabil\u0103.\u003c/p>\u003cspan class=\"arrow\" aria-hidden=\"true\">\u203a\u003c/span>\u003c/a>\n\n    \u003c/div>\u003c/main>\u003cscript>\n(function(){\n  function resizePage(){\n    const frame=window.frameElement;\n    if(!frame) return;\n    const height=Math.ceil(document.body.getBoundingClientRect().height);\n    if(height>0 && frame.style.height!==height+\"px\") frame.style.height=height+\"px\";\n  }\n  window.addEventListener(\"load\",resizePage);\n  new ResizeObserver(resizePage).observe(document.body);\n  if(document.fonts) document.fonts.ready.then(resizePage);\n  resizePage();\n})();\n\u003c/script>\u003c/body>\n\u003c/html>";
-function discoverView(){return `<iframe loading="lazy" class="f-discover-original" title="Descoperă — Alimentație MBS" srcdoc="${esc(ORIGINAL_DISCOVER_HTML)}"></iframe>`}
+const DISC={"understand": {"intro": "<p> Alimentația nu înseamnă doar calorii sau greutate corporală. Prin alimente, organismul primește <strong>energia și nutrienții</strong> necesari pentru funcționarea sa. </p>", "secs": [{"n": 1, "h": "Corpul are nevoie de energie", "html": "<p> Energia din alimente provine în principal din trei macronutrienți: </p><ul><li><strong>carbohidrați</strong>;</li><li><strong>proteine</strong>;</li><li><strong>grăsimi</strong>.</li></ul><p> Fiecare are roluri diferite. Carbohidrații reprezintă o sursă importantă de energie, proteinele furnizează aminoacizi necesari structurii și funcționării organismului, iar grăsimile participă inclusiv la structura celulară și la absorbția vitaminelor liposolubile. </p>", "acts": [["Vezi cum arată o farfurie echilibrată", "go:guide", ""]]}, {"n": 2, "h": "Corpul are nevoie și de micronutrienți", "html": "<p> Vitaminele și mineralele nu furnizează energie în același mod ca macronutrienții, dar sunt implicate în numeroase procese ale organismului. </p><p> De aceea, alimentația nu poate fi privită doar prin întrebarea: </p><p><strong>„Câte calorii mănânc?”</strong></p><p> Contează și <strong>ce nutrienți primește corpul prin acele alimente</strong>. </p>", "acts": []}, {"n": 3, "h": "După ce mănânci, începe digestia", "html": "<p> Alimentele sunt descompuse progresiv în componente pe care organismul le poate absorbi și utiliza. </p><p> Procesul începe din gură și continuă în stomac și intestin. </p><p> Nutrienții absorbiți pot fi apoi utilizați pentru energie, procese metabolice, întreținerea țesuturilor sau depozitați pentru utilizare ulterioară. </p>", "acts": []}, {"n": 4, "h": "Foamea și sațietatea sunt reglate de mai multe semnale", "html": "<p> Decizia de a începe sau de a opri o masă nu depinde de un singur „buton”. </p><p> Creierul integrează informații despre disponibilitatea energiei, semnale provenite din tractul gastrointestinal, hormoni și alți factori. </p><p> În același timp, comportamentul alimentar poate fi influențat și de <strong>miros, gust, disponibilitatea alimentelor, obiceiuri, context și starea emoțională</strong>. </p><p> De aceea, a mânca nu este întotdeauna sinonim cu a răspunde unei nevoi biologice imediate de energie. </p>", "acts": []}, {"n": 5, "h": "Alimentația funcționează ca un ansamblu", "html": "<p> Un singur aliment sau o singură masă nu definește alimentația unei persoane. </p><p> Contează ceea ce se repetă în timp: <strong>varietatea alimentelor, cantitatea, regularitatea meselor și modul în care acestea se integrează în viața de zi cu zi</strong>. </p><p> În <strong>MBS Care</strong>, înainte să încercăm să schimbăm alimentația, începem prin a înțelege ce îi oferim corpului și cum mâncăm în prezent. </p>", "acts": []}], "kicker": "ÎNȚELEG", "t": "Cum funcționează alimentația în raport cu corpul?", "a": 1, "next": [["Următorul pas: Observ →", "go:observe", "f-primary"]], "end": null}, "observe": {"intro": "<p> Acum că ai înțeles rolul alimentației în funcționarea corpului, următorul pas este să observi <strong>cum arată alimentația ta în realitate</strong>. </p><p> Nu încerca încă să schimbi ceva. Pentru moment, doar observă. </p>", "secs": [{"n": 1, "h": "Check-in alimentație", "html": "<p> Gândește-te la ultimele 7 zile: </p><h3>Ritmul meselor</h3><ol start=\"1\"><li>Câte mese mănânc, de obicei, într-o zi?</li><li>Orele meselor sunt relativ constante sau diferă mult?</li><li>Ajung frecvent la masă foarte flămândă?</li></ol><h3>Foamea și sațietatea</h3><ol start=\"4\"><li>Observ când începe să apară foamea?</li><li>Observ momentul în care m-am săturat?</li><li>Continui uneori să mănânc chiar dacă m-am săturat deja?</li><li>Există momente în care mănânc fără să îmi fie foame?</li></ol><h3>Varietate și context</h3><ol start=\"8\"><li>Cât de variată este alimentația mea?</li><li> Mesele mele conțin, de obicei, surse de <strong>proteine, carbohidrați, grăsimi și legume/fructe</strong>? </li><li> Ce observ că îmi influențează cel mai mult alegerile alimentare: foamea, timpul disponibil, oboseala, emoțiile, mediul, obiceiul? </li></ol>", "acts": []}, {"n": 2, "h": "Observă timp de 7 zile", "html": "<p> Urmărește câteva lucruri simple: </p><ul><li>când mănânci;</li><li>ce mănânci;</li><li>nivelul foamei înainte de masă;</li><li>nivelul sațietății după masă;</li><li>cum te simți după ce mănânci;</li><li>situațiile în care apare impulsul de a mânca fără foame.</li></ul><p><strong>Nu judeca și nu încerca să mănânci „perfect” doar pentru că observi.</strong></p><p> Scopul este să vezi mai clar <strong>cum arată relația ta actuală cu alimentația</strong>. </p>", "acts": [["Deschide Jurnalul alimentar", "go:journal", "f-primary"]]}], "kicker": "OBSERV", "t": "Cum mănânc eu acum?", "a": 2, "next": [["Următorul pas: Susțin →", "go:support", "f-primary"]], "end": null}, "support": {"intro": "<p> Ai înțeles rolul alimentației și ai observat cum mănânci în prezent. </p><p> Acum poți începe să construiești o alimentație care îi oferă corpului <strong>energie, nutrienți și suficientă regularitate</strong>. </p><p> Nu este nevoie să schimbi totul deodată. </p>", "secs": [{"n": 1, "h": "Construiește mese complete", "html": "<p> Ca reper simplu, încearcă să incluzi în mesele principale: </p><ul><li><strong>legume și/sau fructe</strong>;</li><li><strong>o sursă de carbohidrați</strong>;</li><li><strong>o sursă de proteine</strong>;</li><li><strong>o sursă de grăsimi</strong>.</li></ul><p> Nu fiecare masă trebuie să arate identic. Important este ansamblul alimentației. </p>", "acts": [["Ghidul farfuriei sănătoase", "go:guide", ""], ["Construiește-ți farfuria", "newplate", ""]]}, {"n": 2, "h": "Caută varietatea", "html": "<p> Alimente diferite furnizează combinații diferite de nutrienți. </p><p> În loc să urmărești câteva alimente considerate „perfecte”, construiește varietate între <strong>legume, fructe, cereale, leguminoase, surse de proteine și grăsimi</strong>. </p>", "acts": []}, {"n": 3, "h": "Creează o structură a meselor", "html": "<p> Un program relativ previzibil al meselor poate face alimentația mai ușor de gestionat. </p><p> Observă ce structură funcționează pentru programul și nevoile tale și încearcă să eviți perioadele foarte lungi fără mâncare dacă acestea te fac să ajungi la masă extrem de flămândă. </p>", "acts": [["Planifică săptămâna", "go:plan", ""]]}, {"n": 4, "h": "Învață să observi foamea și sațietatea", "html": "<p> Înainte să mănânci, întreabă-te: </p><p><strong>„Cât de foame îmi este?”</strong></p><p> În timpul mesei, observă: </p><p><strong>„Cum se schimbă foamea pe măsură ce mănânc?”</strong></p><p> Scopul nu este să controlezi perfect aceste semnale, ci să începi să le recunoști. </p>", "acts": []}, {"n": 5, "h": "Privește și contextul în care mănânci", "html": "<p> Alimentația nu este influențată doar de foame. </p><p> Oboseala, stresul, emoțiile, disponibilitatea alimentelor, timpul și obiceiurile pot modifica ceea ce și cât mâncăm. </p><p> Observarea acestor contexte te ajută să diferențiezi mai bine <strong>nevoia corpului de hrană</strong> de alți factori care declanșează comportamentul alimentar. </p>", "acts": []}, {"n": 6, "h": "Nu împărți alimentele în „bune” și „rele”", "html": "<p> Un singur aliment nu definește calitatea întregii alimentații. </p><p> Privește alimentația ca pe un <strong>model construit în timp</strong>, nu ca pe o succesiune de mese perfecte sau greșite. </p>", "acts": []}, {"n": 7, "h": "Experimentul tău de 14 zile", "html": "<p> Privește ceea ce ai observat în etapa anterioară și alege <strong>1–2 lucruri</strong> pe care vrei să le susții. </p><p> De exemplu: structura meselor, varietatea, compoziția farfuriei sau observarea foamei și sațietății. </p><p> Păstrează-le timp de 14 zile și observă: </p><ul><li>Cum este foamea mea?</li><li>Cum mă simt după mese?</li><li>Cum este energia mea?</li><li>Ce devine mai ușor?</li><li>Ce este încă dificil?</li></ul><p> La final întreabă-te: </p><p><strong>Ce s-a schimbat?</strong></p><p> Nu urmărim o alimentație „perfectă”. </p><p> Construim treptat o alimentație <strong>suficientă, variată și sustenabilă</strong>, care susține corpul și poate fi integrată în viața reală. </p>", "acts": [["Notează în Jurnalul alimentar", "go:journal", ""]]}], "kicker": "SUSȚIN", "t": "Cum îmi construiesc o alimentație care mă susține?", "a": 3, "next": [["Construiește-ți farfuria", "newplate", "f-primary"], ["Planifică-ți mesele", "go:plan", ""], ["Înapoi la Alimentație", "go:home", ""]], "end": "Ai parcurs cele trei direcții: înțeleg, observ, susțin. Poți reveni oricând la oricare dintre ele."}};
+function discoverView(){const items=[['understand','1'],['observe','2'],['support','3']].map(([k,n])=>{const d=DISC[k];return btn(`<span class="f-disc-num">${n}</span><span class="f-disc-copy"><small>${d.kicker}</small><strong>${esc(d.t)}</strong><span>${esc(DISC_SUB[k])}</span></span>${icon('right')}`,'go:'+k,'f-plain f-disc-card')}).join('');return title('Descoperă')+sub('Înțelege rolul alimentației în funcționarea corpului, observă cum mănânci în prezent și construiește o alimentație care te susține.')+`<div class="f-disc-list">${items}</div>`}
+const DISC_SUB={understand:'Înțelege rolul energiei, nutrienților, digestiei, foamei și sațietății.',observe:'Observă structura meselor, semnalele corpului și contextul în care mănânci.',support:'Construiește treptat o alimentație suficientă, variată și sustenabilă.'};
+const lessonActs=a=>a&&a.length?`<div class="f-lesson-acts">${a.map(([l,act,c])=>btn(esc(l),act,c)).join('')}</div>`:'';
+function lessonView(k){const d=DISC[k];return `<div class="f-lesson"><div class="f-lesson-kicker">${d.kicker} · ${d.a} / 3</div>${title(d.t)}<div class="f-lesson-intro">${d.intro}</div>${d.secs.map(s=>`<section class="f-card f-lesson-sec"><div class="f-lesson-head"><span class="f-disc-num">${s.n}</span><h2>${s.h}</h2></div><div class="f-lesson-body">${s.html}</div>${lessonActs(s.acts)}</section>`).join('')}${d.end?`<p class="f-lesson-end">${d.end}</p>`:''}${lessonActs(d.next)}</div>`}
+const understandView=()=>lessonView('understand'),observeView=()=>lessonView('observe'),supportView=()=>lessonView('support');
 // Food source photography: Pexels, https://www.pexels.com/license/ . Source pages and credits retained below.
 const SOURCE_PHOTOS={"P":{"id":6107734,"alt":"Piept de pui crud","credit":"alleksana","page":"https://www.pexels.com/photo/close-up-photo-of-a-raw-chicken-meat-6107734/","download":"https://images.pexels.com/photos/6107734/pexels-photo-6107734.jpeg?cs=srgb&dl=pexels-alleksana-6107734.jpg&fm=jpg","position":"50% 70%","src":"https://images.pexels.com/photos/6107734/pexels-photo-6107734.jpeg?auto=compress&cs=tinysrgb&w=800"},"C":{"id":4110250,"alt":"Boabe de orez crud, alb și integral","credit":"Polina Tankilevitch","page":"https://www.pexels.com/photo/close-up-photo-of-assorted-grains-4110250/","download":"https://images.pexels.com/photos/4110250/pexels-photo-4110250.jpeg?cs=srgb&dl=pexels-polina-tankilevitch-4110250.jpg&fm=jpg","position":"50% 40%","src":"https://images.pexels.com/photos/4110250/pexels-photo-4110250.jpeg?auto=compress&cs=tinysrgb&w=800"},"G":{"id":3850668,"alt":"Avocado, semințe și ulei","credit":"ready made","page":"https://www.pexels.com/photo/avocado-slice-on-table-3850668/","download":"https://images.pexels.com/photos/3850668/pexels-photo-3850668.jpeg?cs=srgb&dl=pexels-readymade-3850668.jpg&fm=jpg","position":"50% 64%","src":"https://images.pexels.com/photos/3850668/pexels-photo-3850668.jpeg?auto=compress&cs=tinysrgb&w=800"},"L":{"id":4162151,"alt":"Broccoli și conopidă proaspete","credit":"Magda Ehlers","page":"https://www.pexels.com/photo/fresh-vegetables-on-the-table-4162151/","download":"https://images.pexels.com/photos/4162151/pexels-photo-4162151.jpeg?cs=srgb&dl=pexels-magda-ehlers-pexels-4162151.jpg&fm=jpg","position":"50% 58%","src":"https://images.pexels.com/photos/4162151/pexels-photo-4162151.jpeg?auto=compress&cs=tinysrgb&w=800"},"F":{"id":9444418,"alt":"Mere, pere și struguri proaspeți","credit":"chickenbunny","page":"https://www.pexels.com/photo/overhead-shot-of-fruits-in-a-basket-9444418/","download":"https://images.pexels.com/photos/9444418/pexels-photo-9444418.jpeg?cs=srgb&dl=pexels-chickenbunny-102941452-9444418.jpg&fm=jpg","position":"50% 50%","src":"https://images.pexels.com/photos/9444418/pexels-photo-9444418.jpeg?auto=compress&cs=tinysrgb&w=800"}};
 function sourcePhoto(c){const p=SOURCE_PHOTOS[c];return `<div class="f-photo" style="position:relative;overflow:hidden;border-radius:0"><div style="position:absolute;inset:0;display:grid;place-items:center;color:var(--dark)" aria-hidden="true">${icon(ci[c])}</div><img class="f-photo" style="position:absolute;inset:0;height:100%;object-position:${p.position}" src="${esc(p.src)}" data-fallback="${esc(p.download)}" alt="${esc(p.alt)}" loading="lazy" decoding="async" onerror="if(this.dataset.fallback){this.src=this.dataset.fallback;delete this.dataset.fallback}else{this.style.display='none'}"></div>`}
-function guideView(){const example=['Broccoli','Piept de pui','Orez','Ulei de măsline','Mere'].map(n=>({id:FOODS.find(f=>f.n===n).id,q:150}));return title('Ghid de organizare')+card(h2('Farfuria sănătoasă')+plate(example)+sub('Reper vizual: 50% legume și verdețuri, 25% proteine, 25% carbohidrați, alături de o sursă de grăsimi. Fructul este separat și opțional, de preferat la micul dejun, prânz sau gustare. În această structură a mesei, nu se recomandă adăugarea fructului la cină. Proporțiile sunt orientative.')+line+sub('Pentru o gustare mai sățioasă, evită să consumi carbohidrații singuri. Asociază-i cu o sursă de proteine și/sau grăsimi. De exemplu, un fruct cu iaurt sau cu nuci.'))+h2('Surse alimentare')+`<div class="f-grid">${catKeys.filter(c=>c!=='A').map(c=>btn(sourcePhoto(c)+`<div class="f-photo-copy"><h3>${category[c]}</h3>${sub('Vezi sursele')}</div>`,'libcat:'+c,'f-tile f-photo-card')).join('')}</div>`}
+function guideView(){const example=['Broccoli','Piept de pui','Orez','Ulei de măsline','Mere'].map(n=>({id:FOODS.find(f=>f.n===n).id,q:150}));return title('Ghid de organizare')+card(h2('Farfuria sănătoasă')+plate(example)+sub('Reper vizual: 50% legume și verdețuri, 25% proteine, 25% carbohidrați, alături de o sursă de grăsimi. Fructul este separat și opțional; de obicei se potrivește bine la micul dejun, la prânz sau ca gustare. Proporțiile sunt orientative și le poți adapta nevoilor tale.')+line+sub('Pentru o gustare mai sățioasă, poți asocia carbohidrații cu o sursă de proteine și/sau grăsimi. De exemplu, un fruct cu iaurt sau cu nuci.'))+h2('Surse alimentare')+`<div class="f-grid">${catKeys.filter(c=>c!=='A').map(c=>btn(sourcePhoto(c)+`<div class="f-photo-copy"><h3>${category[c]}</h3>${sub('Vezi sursele')}</div>`,'libcat:'+c,'f-tile f-photo-card')).join('')}</div>`}
 function libView(){const fs=FOODS.filter(f=>f.c===lib.cat&&(lib.sub==='Toate'||f.sub===lib.sub)&&norm(f.n).includes(norm(lib.search)));const subs=['Toate',...new Set(FOODS.filter(f=>f.c===lib.cat).map(f=>f.sub))];return title('Biblioteca de ingrediente')+sub(`${FOODS.length} ingrediente · surse comune`)+segments(catKeys.map(c=>category[c]),category[lib.cat],'liblabel')+search('libsearch',lib.search,'Caută ingredientul...')+select('libsub',lib.sub,subs)+card(fs.length?fs.map(f=>row(grow(`<h3>${esc(f.n)}</h3>${sub(f.sub+' · porție recomandată: '+fmtq(f.q)+' '+f.u+stw(f))}`)+`<span class="f-badge">${f.d}</span>`)+foodNutritionHTML(f)).join(line):sub('Niciun rezultat.'))+sub('Valori per 100 g parte comestibilă. C disponibili sunt preluați de la CREA sau estimați din carbohidrații totali USDA minus fibre.')}
 function startBuilder(r=null,m=null,selectedCategory=null){builder={mode:r||m?.source==='recipe'?'complete':'plate',name:m?.name||r?.n||'',type:m?.type||r?.s||(screen==='picker'&&picker?slotType(picker.k):'Prânz'),base:r?clone(r.items):m?.source==='recipe'&&m.recipeId!=null?clone(recipe(m.recipeId)?.items||[]):[],items:m?clone(m.items):r?clone(r.items):[],recipeId:r?.id??m?.recipeId??null,edit:m?.id||null,returnToPicker:screen==='picker',cat:'P',search:'',pick:false};if(builder.mode==='complete')builder.cat=gaps(builder.base,builder.type)[0]||(builder.type==='Cină'?'P':'F');if(builder.type==='Cină'&&builder.cat==='F')builder.cat='P';if(selectedCategory&&builderCategories(builder).includes(selectedCategory)){builder.cat=selectedCategory;builder.pick=true;}route('builder');if(builder.pick)scrollBuilderSelector()}
 function builderView(){if(!builder)return emptyBox('Nicio masă selectată');const b=builder,miss=gaps(b.items,b.type),cats=builderCategories(b),baseIds=new Set(b.base.map(x=>x.id)),choices=FOODS.filter(f=>f.c===b.cat&&norm(f.n).includes(norm(b.search))&&!(b.mode==='complete'&&baseIds.has(f.id)));return title(b.mode==='complete'?'Completează-ți masa':'Construiește-ți farfuria')+(b.mode==='complete'?card(row(thumb(b.recipeId)+grow(`<h3>${esc(recipe(b.recipeId)?.n||b.name)}</h3>${sub('Rețeta de bază · 1 porție')}`))):card(row('<label for="mbs-meal-type">Tipul mesei</label>'+select('btype',b.type,types).replace('<select ','<select id="mbs-meal-type" '),'f-meal-type')))+card(b.type==='Gustare'?h2('Gustare echilibrată'):plate(b.items,b.type,'builder')+sub(b.mode==='plate'?'Selectează o categorie din farfurie.':'Completează doar componentele lipsă; rețeta de bază rămâne neschimbată.'))+card(h2('Structura mesei')+cats.map(c=>btn(row(icon(ci[c])+grow(`<h3>${category[c]}</h3>${sub(b.items.filter(x=>food(x.id)?.c===c).map(x=>`${iname(x)} · ${fmtq(x.q)} ${food(x.id).u}`).join(', ')||'Neselectat')}`)+(c==='F'&&!groupsOf(b.items).F?'<span class="f-badge">Opțional</span>':miss.includes(c)?'<span class="f-badge">De completat</span>':icon('check'))),'bc:'+c,'f-plain','style="width:100%"')).join(line))+card('<div id="f-builder-selector"></div>'+row(grow(h2(category[b.cat]))+ib(b.pick?'up':'plus','bpick','Alege ingrediente'))+b.items.filter(x=>food(x.id)?.c===b.cat&&!(b.mode==='complete'&&baseIds.has(x.id))).map(x=>row(grow(`<h3>${esc(iname(x))}</h3>`)+num('bq:'+x.id,x.q,1)+sub(food(x.id).u)+ib('close','bremove:'+x.id,'Elimină ingredient'))).join(line)+(b.pick?search('bsearch',b.search,'Caută în bibliotecă...')+choices.map(f=>btn(row(grow(`<h3>${esc(f.n)}</h3>${sub(f.sub)}`)+(b.items.some(x=>x.id===f.id)?icon('check'):icon('plus'))),'badd:'+f.id,'f-plain','style="width:100%"')).join(line):'')+btn('Selectează ingrediente','bpick','f-outline'))+card(h2('Rezumatul mesei')+macroHTML(b.items)+(miss.length?`<div class="f-notice">De completat: ${miss.map(c=>category[c]).join(', ')}. Evaluare orientativă a structurii, nu a necesarului individual.</div>`:sub('Structura de bază este acoperită.'))+`<label>Denumirea mesei<input data-in="bname" value="${esc(b.name)}" placeholder="De exemplu: Bowl cu legume"></label>`+btn('Salvează în Mesele mele','bsave','f-primary',!b.items.length?'disabled':''))}
@@ -12754,9 +12205,14 @@ function storageInfo(p,d){if(p.g===2)return 'Păstrează în recipiente uscate, 
 function prepView(){const ts=prepTasks(),done=ts.filter(t=>t.slots.every(s=>prepped(s.id))).length,shown=t=>prepFilter==='Toate'||(prepFilter==='Finalizate'?t.slots.every(s=>prepped(s.id)):t.slots.some(s=>!prepped(s.id)));const gr=['Mese complete','Componente de gătit','Ingrediente de pregătit'];return row(grow(title('Meal Prep'))+ib('more','prepmenu','Opțiuni Meal Prep'))+card(h2('Pentru ce zile pregătești?')+row(ib('back','prepprev','Săptămâna anterioară')+grow(`<strong>${fmt(prepWeek)} – ${fmt(addDate(prepWeek,6))}</strong>`)+ib('right','prepnext','Săptămâna următoare'))+weekbar(prepWeek,prepDays,'prepdate')+sub(`${prepDays.length} zile selectate · pregătire opțională${prepDays.length?' · '+prepDays.slice().sort().map(d=>fmt(d)).join(', '):''}`)+line+row(grow(`<strong>${done} din ${ts.length} sarcini finalizate</strong>`)+sub(`${ts.length?Math.round(done/ts.length*100):0}%`))+progress(done,ts.length))+(prepMenu?card(btn('Copiază sarcinile','prepcopy','f-plain')+btn('Resetează bifele','prepreset','f-plain')):'')+segments(['Toate','De pregătit','Finalizate'],prepFilter,'prepfilter')+card(gr.map((g,i)=>{const a=ts.filter(t=>t.g===i&&shown(t));return a.length?row(icon(['plate','pot','box'][i])+grow(h2(g))+sub(`${a.filter(t=>t.slots.every(s=>prepped(s.id))).length}/${a.length}`))+a.map(t=>{const done=t.slots.every(s=>prepped(s.id)),left=t.slots.filter(s=>!prepped(s.id)).reduce((a,s)=>a+s.q,0),total=t.slots.reduce((a,s)=>a+s.q,0);return row(checkbox(done,'prepcheck:'+encodeURIComponent(t.sig),t.n)+grow(btn(`<span class="${done?'f-done':''}">${esc(t.n)}</span>${sub(`${fmtq(done?total:left)} ${t.u}${t.raw?' înainte de gătire':''} · ${t.slots.length} mese${left&&left<total?' · Parțial pregătit':''}`)}`,'prepopen:'+encodeURIComponent(t.sig),'f-plain','style="width:100%;font-weight:600"'))+ib(prepOpen===t.sig?'up':'down','prepopen:'+encodeURIComponent(t.sig),'Detalii'))+(prepOpen===t.sig?`<div class="f-details"><h3>Preparare</h3>${esc(t.step)}${line}<h3>Destinația porțiilor</h3>${t.slots.map(s=>row(checkbox(prepped(s.id),'prepslot:'+encodeURIComponent(s.id),s.m.name)+grow(`<strong>${esc(fmt(s.d,true))}</strong>${sub(s.k+' · '+s.m.name)}`)+sub(`${fmtq(s.q)} ${t.u}`))+sub(storageInfo(t,s.d))).join(line)}${line}<h3>Porționare și păstrare</h3>${sub('Etichetează recipientul cu data preparării și destinația. Respectă instrucțiunile de păstrare; dacă nu sunt îndeplinite, pregătește din nou în ziua mesei.')}</div>`:'')}).join('')+line:''}).join('')+(!ts.some(shown)?`<div class="f-empty">${icon('pot')}<h3>${!prepDays.length?'Selectează zilele pentru pregătire':!ts.length?'Nu există sarcini de pregătit':prepFilter==='Finalizate'?'Nicio sarcină finalizată':'Toate sarcinile sunt finalizate'}</h3></div>`:'') )+orphanView()+sub('Sarcinile sunt preluate din Planificator. Porțiile pregătite apar în Meniul de astăzi.')+`<details class="f-card"><summary>Siguranța alimentară</summary>${sub('Recomandări generale de păstrare: Food Standards Agency și FoodSafety.gov. Condițiile reale de păstrare trebuie respectate.')}<a href="https://www.food.gov.uk/safety-hygiene/cooking-your-food" target="_blank" rel="noopener">Ghid FSA</a><a href="https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety" target="_blank" rel="noopener">Ghid FoodSafety.gov</a></details>`}
 function actionFor(x,m){const f=food(x.id);if(!f)return 'Pregătește ingredientul';let n=f.n.toLowerCase(),r=recipe(m.recipeId);if(rawGrains.includes(f.n))return (f.n.startsWith('Cartofi')?(r?.id===20||r?.id===24?'Coace ':'Pregătește '):f.n==='Couscous'?'Hidratează ':'Fierbe ')+n;if(f.n==='Ouă')return 'Gătește ouăle conform rețetei';if(f.d==='omnivor')return 'Gătește '+n+' conform rețetei';if(f.n==='Tofu')return 'Pregătește tofu conform rețetei';if(f.c==='L')return 'Spală și pregătește '+n+' conform rețetei';if(f.c==='F')return 'Pregătește '+n;if(f.n==='Pâine integrală'&&m.type==='Mic dejun')return 'Prăjește pâinea';return 'Adaugă '+n;}
 function todayView(){const d=today(),slots=planSlots(d),keys=[...types,...Object.keys(slots).filter(k=>!types.includes(k))];return title('Meniul de astăzi')+sub(fmt(d,true))+(Object.keys(slots).length?card(keys.map(k=>{const m=slots[k];if(!m)return row(icon(mi[types.indexOf(slotType(k))])+grow(`<h3>${esc(k)}</h3>${sub('Neplanificat')}`));const parts=prepParts(m),ready=parts.filter(p=>prepped(partId(m,p))),whole=ready.some(p=>p.g===0),ids=new Set(ready.flatMap(p=>p.foodIds)),remaining=m.items.filter(x=>!ids.has(x.id));return `<div class="f-stack"><div class="f-kicker">${esc(k.toUpperCase())}</div>${btn(row(thumb(m.recipeId)+grow(`<h3>${esc(mealLabel(m))}</h3>${sub(m.portions+' '+(m.portions===1?'porție':'porții'))}<div class="f-sub f-ok">${whole?'Pregătită în avans':ready.length?'Parțial pregătită':'De pregătit'}</div>`)+icon(todayOpen===k?'up':'down')),'todayopen:'+encodeURIComponent(k),'f-plain','style="width:100%"')}${todayOpen===k?`<div class="f-details">${macroHTML(mealNutritionItems(m))}${ready.length?'<h3 class="f-ok">Deja pregătit</h3>'+ready.map(p=>row(icon('check')+grow(esc(p.n))+sub(fmtq(p.q*m.portions)+' '+p.u+(p.raw?' înainte de gătire':'')))).join('')+line:''}<h3>Ce mai ai de făcut</h3>${remaining.map(x=>row(grow(esc(actionFor(x,m)))+sub(fmtq(x.q*m.portions)+' '+food(x.id)?.u))).join('')}${sub(whole?'Verifică păstrarea și reîncălzește, dacă este necesar.':'Pregătește componentele rămase conform rețetei, apoi asamblează.')} ${m.recipeId!=null?btn('Vezi rețeta completă','recipe:'+m.recipeId,'f-plain'):''}</div>`:''}</div>`}).join(line)):emptyBox('Nicio masă planificată','Organizează mesele zilei în Planificator.',btn('Deschide Planificatorul','go:plan','f-primary')))}
-const sensations=['Foame','Poftă','Sațietate','Tensiune','Nu îmi este clar'];const emotions=['Calm','Bucurie','Stres','Oboseală','Tristețe','Furie','Neliniște','Plictiseală','Vinovăție','Satisfacție'];
+const JBODY=[["b1", "Senzații de bază", ["Tensiune", "Amorțeală", "Presiune", "Gol", "Cald", "Rece", "Frisoane", "Nu îmi este clar"]], ["b2", "Gât și maxilar", ["Nod în gât", "Strângere în gât", "Gât tensionat sau blocat", "Tensiune în maxilar"]], ["b3", "Piept, inimă și respirație", ["Strângere în piept", "Apăsare în piept", "Greutate în piept", "Blocaj în piept", "„Închidere” în zona inimii", "Respirație blocată", "Respirație scurtă sau rapidă", "Dificultăți de respirație", "Bătăi accelerate ale inimii"]], ["b4", "Stomac și digestie", ["Foame", "Sațietate", "Gol în stomac", "Stomac strâns", "Contracție în stomac", "Blocaj în stomac", "Greutate în stomac", "Senzație de umflare", "Greață", "Dureri abdominale", "Tulburări digestive"]], ["b5", "Umeri, spate și mușchi", ["Tensiune în umeri", "Dureri de ceafă", "Spate rigid", "Dureri de spate", "Contracturi", "Încordare, rigiditate", "Dureri musculare"]], ["b6", "Activare și alertă", ["Alertă constantă", "Neliniște fizică", "Agitație", "Disconfort difuz"]], ["b7", "Blocaj și epuizare", ["Îngheț, blocaj, retragere", "Lentoare", "Slăbiciune", "Senzație de greutate", "Energie scăzută", "Oboseală"]], ["b8", "Descărcare", ["Plâns", "Tremur", "Furnicături", "Amețeli"]], ["b9", "Reglare și ușurare", ["Ușurare corporală", "Relaxare profundă", "Respirație mai profundă", "Calm în corp", "Zâmbet spontan"]]],JEMO=[["e1", "Emoții de bază", ["Furie", "Iritare", "Tristețe", "Melancolie", "Frică", "Rușine", "Vinovăție", "Bucurie", "Calm", "Stres", "Plictiseală"]], ["e2", "Siguranță și relații", ["Neputință", "Panică", "Anxietate", "Îngrijorare", "Neliniște", "Nesiguranță", "Respingere", "Dor profund", "Teamă de abandon", "Singurătate", "Gelozie"]], ["e3", "Identitate", ["Autocritică", "Inadecvare", "Furie spre sine", "Dezamăgire față de sine", "Frustrare", "Nemulțumire", "Frică de judecată"]], ["e4", "Gol și epuizare", ["Gol interior", "Confuzie", "Apatie", "Demotivare", "Epuizare emoțională", "Deconectare", "Copleșire", "Disperare"]], ["e5", "Liniștire și expansiune", ["Liniște", "Claritate", "Ușurare", "Compasiune de sine", "Satisfacție", "Recunoștință", "Plăcere de a trăi", "Libertate", "Încredere în sine", "Curaj", "Curiozitate", "Împlinire"]]],JTHO=[["t1", "Gânduri frecvente", ["Ar trebui să mă controlez", "Nu am voie", "Am greșit deja, mai bine renunț", "Merit o recompensă", "Vreau să nu mai simt asta", "Nu mi-e foame, dar mănânc", "Mă gândesc mereu la mâncare", "Mă judec", "Mă compar cu alții", "Nu am timp", "Nu mă gândesc la nimic", "Nu îmi este clar"]]];
+const JTOP={body:['Foame','Sațietate','Gol în stomac','Stomac strâns','Greutate în stomac','Senzație de umflare','Tensiune','Nod în gât','Strângere în piept','Oboseală','Agitație','Calm în corp'],emotions:['Furie','Tristețe','Frică','Rușine','Vinovăție','Bucurie','Calm','Stres','Plictiseală','Anxietate','Singurătate','Copleșire'],thoughts:['Ar trebui să mă controlez','Nu am voie','Am greșit deja, mai bine renunț','Merit o recompensă','Nu mi-e foame, dar mănânc','Mă judec','Mă compar cu alții','Nu mă gândesc la nimic']};
+let jOpen={};const initJOpen=()=>{jOpen={};const e=journalEntry||{};[[JBODY,'body'],[JEMO,'emotions'],[JTHO,'thoughts']].forEach(([G,f])=>{const sel=e[f]||[],top=JTOP[f];jOpen['more_'+f]=sel.some(x=>!top.includes(x));G.forEach(([k,,items])=>{jOpen[k]=items.some(x=>sel.includes(x)&&!top.includes(x))})})};
+const jGroups=(G0,sel,act,skip=[])=>{const G=G0.map(([k,l,items])=>[k,l,items.filter(x=>!skip.includes(x))]).filter(g=>g[2].length);return G.map(([k,label,items])=>{const n=items.filter(x=>sel.includes(x)).length,open=jOpen[k];return `<div class="f-jgrp">${G.length>1?btn(`<span>${esc(label)}</span>${n?`<span class="f-badge">${n}</span>`:''}<span class="f-jchev">${open?'−':'+'}</span>`,'jgrp:'+k,'f-plain f-jgrp-head'):''}${open||G.length===1?`<div class="f-row f-wrap">${items.map(x=>btn(esc(x),act+':'+encodeURIComponent(x),'f-chip '+(sel.includes(x)?'f-selected':''))).join('')}</div>`:''}</div>`}).join('')};
+const jBlock=(f,G,sel,act)=>{const top=JTOP[f],open=jOpen['more_'+f];return `<div class="f-row f-wrap">${top.map(x=>btn(esc(x),act+':'+encodeURIComponent(x),'f-chip '+(sel.includes(x)?'f-selected':''))).join('')}</div>`+btn(open?'− Mai puține':'+ Mai multe','jgrp:more_'+f,'f-plain f-jmore')+(open?jGroups(G,sel,act,top):'')};
+const jBadges=e=>[...(e.body||[]),e.hunger,...(e.emotions||[]),...(e.thoughts||[])].filter(Boolean);
 const journalNutritionHTML=e=>e.nutrition?sub('Masă preluată din plan: '+esc(e.nutrition.name))+macroHTML(e.nutrition.items):'';
-function journalView(){return title('Jurnal alimentar')+sub('Observă ce se întâmplă în tine în raport cu alimentația.')+btn('＋ Adaugă o observație','jnew','f-primary')+h2('Observațiile mele')+(db.journal.length?db.journal.slice().sort((a,b)=>b.date.localeCompare(a.date)||b.created-a.created).map(e=>card(btn(`<div class="f-stack">${row(grow(sub(fmt(e.date,true)))+icon('right'))}${e.meal!=='Nespecificat'?`<h3>${esc(e.meal)}</h3>`:''}${e.note?`<div class="f-journal">${esc(e.note.slice(0,200))}${e.note.length>200?'…':''}</div>`:''}${journalNutritionHTML(e)}<div class="f-row f-wrap">${[e.hunger,...e.emotions].filter(Boolean).map(x=>`<span class="f-badge">${esc(x)}</span>`).join('')}</div></div>`,'jedit:'+e.id,'f-plain','style="width:100%"'))).join(''):emptyBox('Jurnalul tău este gol','Poți nota orice experiență alimentară pe care dorești să o înțelegi mai bine.'))+sub('Observațiile sunt opționale. Nu sunt interpretate automat. Datele sunt păstrate local în acest browser.')}
+function journalView(){return title('Jurnal alimentar')+sub('Observă ce se întâmplă în tine în raport cu alimentația.')+btn('＋ Adaugă o observație','jnew','f-primary')+h2('Observațiile mele')+(db.journal.length?db.journal.slice().sort((a,b)=>b.date.localeCompare(a.date)||b.created-a.created).map(e=>card(btn(`<div class="f-stack">${row(grow(sub(fmt(e.date,true)))+icon('right'))}${e.meal!=='Nespecificat'?`<h3>${esc(e.meal)}</h3>`:''}${e.note?`<div class="f-journal">${esc(e.note.slice(0,200))}${e.note.length>200?'…':''}</div>`:''}${journalNutritionHTML(e)}<div class="f-row f-wrap">${jBadges(e).map(x=>`<span class="f-badge">${esc(x)}</span>`).join('')}</div></div>`,'jedit:'+e.id,'f-plain','style="width:100%"'))).join(''):emptyBox('Jurnalul tău este gol','Poți nota orice experiență alimentară pe care dorești să o înțelegi mai bine.'))+sub('Observațiile sunt opționale. Nu sunt interpretate automat. Datele sunt păstrate local în acest browser.')}
 function journalEditView(){const e=journalEntry;return title(e.id?'Observația mea':'Observație nouă')+card(`<label>Data${date('jdate',e.date)}</label><label>Momentul alimentar (opțional)${select('jmeal',e.meal,['Nespecificat',...types,'Între mese'])}</label>`)+card(h2('Masă din planificator')+journalNutritionHTML(e)+(e.nutrition?btn('Elimină masa atașată','jnutremove','f-plain'):Object.entries(planSlots(e.date)).map(([slot,m])=>btn(esc('Atașează '+slot+' · '+m.name),'jnutadd:'+encodeURIComponent(slot),'f-plain')).join('')||sub('Nu există mese planificate pentru data selectată.')))+card(h2('Ce ai observat în corp?')+sub('Înaintea momentului alimentar')+`<div class="f-row f-wrap">${sensations.map(x=>btn(esc(x),'jhunger:'+encodeURIComponent(x),'f-chip '+(e.hunger===x?'f-selected':''))).join('')}</div>`)+card(h2('Cum te-ai simțit?')+`<div class="f-row f-wrap">${emotions.map(x=>btn(esc(x),'jemotion:'+encodeURIComponent(x),'f-chip '+(e.emotions.includes(x)?'f-selected':''))).join('')}</div>`)+card(h2('Ce ai mai observat?')+`<textarea data-in="jnote" rows="6" placeholder="Ce s-a întâmplat înainte, în timpul sau după masă?">${esc(e.note)}</textarea>`)+btn('Salvează observația','jsave','f-primary')+(e.id?btn('Șterge observația','jdelete','f-danger'):'')+sub('Nu este necesar să completezi toate câmpurile.')}
 function backupView(){
  const counts=[['Mese salvate',db.meals.length],['Rețete favorite',db.favorites.length],['Zile planificate',Object.keys(db.plan).length],['Meniuri salvate',db.menus.length],['Observații în jurnal',db.journal.length]];
@@ -12785,9 +12241,9 @@ async function importFoodBackup(){
  const previous=db;db=restored;save();if(!storageOK){db=previous;notify('Restaurarea nu a putut fi salvată în browser.');return}
  notice='Datele au fost restaurate.';jump('home');
 }
-function journalEditView(){const e=journalEntry;return title(e.id?'Observația mea':'Observație nouă')+card(`<label>Data${date('jdate',e.date)}</label><label>Momentul alimentar (opțional)${select('jmeal',e.meal,['Nespecificat',...types,'Între mese'])}</label>`)+card(h2('Ce ai observat în corp?')+sub('Înaintea momentului alimentar')+`<div class="f-row f-wrap">${sensations.map(x=>btn(esc(x),'jhunger:'+encodeURIComponent(x),'f-chip '+(e.hunger===x?'f-selected':''))).join('')}</div>`)+card(h2('Cum te-ai simțit?')+`<div class="f-row f-wrap">${emotions.map(x=>btn(esc(x),'jemotion:'+encodeURIComponent(x),'f-chip '+(e.emotions.includes(x)?'f-selected':''))).join('')}</div>`)+card(h2('Ce ai mai observat?')+`<textarea data-in="jnote" rows="6" placeholder="Ce s-a întâmplat înainte, în timpul sau după masă?">${esc(e.note)}</textarea>`)+btn('Salvează observația','jsave','f-primary')+(e.id?btn('Șterge observația','jdelete','f-danger'):'')+sub('Nu este necesar să completezi toate câmpurile.')}
-function render(){const y=window.scrollY;const active=document.activeElement, focus=active?.dataset?.in, selection=active?.selectionStart;let content;try{content=({home:homeView,backup:backupView,orientation:orientationView,discover:discoverView,guide:guideView,library:libView,builder:builderView,catalog:catalogView,recipe:recipeView,meals:myMealsView,plan:planView,picker:pickerView,menus:menusView,generator:genConfigView,genresult:genResultView,shopping:shoppingView,prep:prepView,today:todayView,journal:journalView,journalEdit:journalEditView}[screen]||homeView)()}catch(e){console.error('MBS Alimentație',e);content=emptyBox('Nu s-a putut afișa pagina','Revino la pagina principală.',btn('Alimentație','go:home','f-primary'))}
-root.innerHTML=`<div class="f-shell${screen==='home'?' f-shell-home':''}"><header class="f-header">${screen==='home'?'<button type="button" class="f-plain" data-page="careBody">‹ Înapoi la Corp</button>':btn('‹ '+(screen==='recipe'||screen==='orientation'?'Înapoi':screen==='shopping'&&(shopEdit!=null||shopAdd)?'Cumpărături':'Alimentație'),'back','f-plain')}<span class="f-brand">${brandSource?`<img class="f-brand-img" src="${brandSource}" alt="MBS® Evolution">`:'MBS®'}</span></header>${screen==='discover'?'':'<div class="f-kicker">MBS CARE · ALIMENTAȚIE</div>'}${notice?`<div class="f-notice f-row">${grow(esc(notice))}${ib('close','noticeclose','Închide')}</div>`:''}${!storageOK?'<div class="f-notice">Salvarea locală nu este disponibilă în acest browser.</div>':''}${content}<div class="f-sub f-foot">* Valori nutriționale orientative, cu scop educațional.</div></div>`;
+function journalEditView(){const e=journalEntry;return title(e.id?'Observația mea':'Observație nouă')+card(`<label>Data${date('jdate',e.date)}</label><label>Momentul alimentar (opțional)${select('jmeal',e.meal,['Nespecificat',...types,'Între mese'])}</label>`)+card(h2('Ce simți în corp?')+sub('Poți alege mai multe răspunsuri')+jBlock('body',JBODY,e.body,'jbody'))+card(h2('Ce emoție simți?')+sub('Poți alege mai multe răspunsuri')+jBlock('emotions',JEMO,e.emotions,'jemotion'))+card(h2('Ce gânduri ai?')+sub('Poți alege mai multe răspunsuri')+jBlock('thoughts',JTHO,e.thoughts,'jthought'))+card(h2('Alte observații')+`<textarea data-in="jnote" rows="6" placeholder="Scrie liber ce s-a întâmplat înainte, în timpul sau după masă.">${esc(e.note)}</textarea>`)+btn('Salvează observația','jsave','f-primary')+(e.id?btn('Șterge observația','jdelete','f-danger'):'')+sub('Nu este necesar să completezi toate câmpurile.')}
+function render(){const y=window.scrollY;const active=document.activeElement, focus=active?.dataset?.in, selection=active?.selectionStart;let content;try{content=({home:homeView,backup:backupView,orientation:orientationView,discover:discoverView,understand:understandView,observe:observeView,support:supportView,guide:guideView,library:libView,builder:builderView,catalog:catalogView,recipe:recipeView,meals:myMealsView,plan:planView,picker:pickerView,menus:menusView,generator:genConfigView,genresult:genResultView,shopping:shoppingView,prep:prepView,today:todayView,journal:journalView,journalEdit:journalEditView}[screen]||homeView)()}catch(e){console.error('MBS Alimentație',e);content=emptyBox('Nu s-a putut afișa pagina','Revino la pagina principală.',btn('Alimentație','go:home','f-primary'))}
+root.innerHTML=`<div class="f-shell${screen==='home'?' f-shell-home':''}"><header class="f-header">${screen==='home'?'<button type="button" class="f-plain" data-page="careBody">‹ Înapoi la Corp</button>':btn('‹ '+(screen==='recipe'||screen==='orientation'?'Înapoi':['understand','observe','support'].includes(screen)?'Descoperă':screen==='shopping'&&(shopEdit!=null||shopAdd)?'Cumpărături':'Alimentație'),'back','f-plain')}<span class="f-brand">${brandSource?`<img class="f-brand-img" src="${brandSource}" alt="MBS® Evolution">`:'MBS®'}</span></header><div class="f-kicker">MBS CARE · ALIMENTAȚIE</div>${notice?`<div class="f-notice f-row">${grow(esc(notice))}${ib('close','noticeclose','Închide')}</div>`:''}${!storageOK?'<div class="f-notice">Salvarea locală nu este disponibilă în acest browser.</div>':''}${content}${['library','builder','catalog','recipe'].includes(screen)?'<div class="f-sub f-foot">* Valori nutriționale orientative, cu scop educațional.</div>':''}</div>`;
 if(focus){const el=[...root.querySelectorAll('[data-in]')].find(x=>x.dataset.in===focus);if(el){el.focus({preventScroll:true});if(typeof selection==='number'&&el.setSelectionRange)try{el.setSelectionRange(selection,selection)}catch{}}}window.scrollTo({top:y,behavior:'instant'})}
 const setToggle=(a,v)=>a.includes(v)?a.filter(x=>x!==v):[...a,v];
 async function copyText(t,share=false){try{if(share&&navigator.share){await navigator.share({text:t});return}if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(t);notify('Lista a fost copiată.');return}}catch(e){if(e.name==='AbortError')return}const el=document.createElement('textarea');el.value=t;root.appendChild(el);el.select();let ok=false;try{ok=document.execCommand('copy')}catch{}el.remove();if(ok)notify('Lista a fost copiată.');else prompt('Copiază lista:',t)}
@@ -12815,7 +12271,7 @@ case 'copyday':{const d=prompt('Copiază ziua la data (AAAA-LL-ZZ)',addDate(plan
 case 'genduration':gen.duration=n;break;case 'genminus':gen.portions=Math.max(1,gen.portions-1);break;case 'genplus':gen.portions=Math.min(12,gen.portions+1);break;case 'gensnack':gen.snack=!gen.snack;break;case 'genadvanced':gen.advanced=!gen.advanced;break;case 'genbudget':gen.budget=!gen.budget;break;case 'genprep':gen.prep=!gen.prep;break;case 'genremember':gen.remember=!gen.remember;break;case 'genexclude':genExclude=!genExclude;break;case 'genunexclude':gen.exclude=gen.exclude.filter(x=>x!==n);break;case 'generate':if(db.draft&&!confirm('Înlocuiești ultima schiță generată?'))return;generate();return;case 'gendraft':gen=clone(db.draft.cfg);genDay=0;genTransfer=false;route('genresult');return;case 'genday':genDay=Number(v.split(' ')[1])-1;break;case 'genlock':db.draft.days[genDay][v].locked=!db.draft.days[genDay][v].locked;save();break;case 'genone':regenerate(genDay,v);return;case 'regenDay':regenerate(genDay);return;case 'regenAll':regenerate();return;case 'gentransfer':genTransfer=!genTransfer;break;case 'genconfirm':{const draft=db.draft;if(!validDate(genDate))return;const writes=draft.days.flatMap((day,i)=>Object.entries(day).filter(([k,m])=>m.id!=null).map(([k,m])=>({d:addDate(genDate,i),k,r:recipe(m.id)})));if(!writes.length){notify('Nu există mese disponibile pentru transfer.');return}const n=writes.filter(w=>planSlots(w.d)[w.k]).length;if(n&&!confirm(`Înlocuiești ${n} mese existente în Planificator?`))return;for(const w of writes){db.plan[w.d]??={};db.plan[w.d][w.k]={...mealFromRecipe(w.r),id:uid(),portions:draft.cfg.portions}}db.draft=null;save();planDay=genDate;genTransfer=false;jump('plan');return}
 case 'shopmenu':shopMenu=!shopMenu;break;case 'shopfilter':shopFilter=v;break;case 'shopcollapse':shopCollapsed=setToggle(shopCollapsed,v);break;case 'shopedit':shopEdit=n;break;case 'shopclose':shopEdit=null;save();break;case 'shopremove':if(confirm('Elimini produsul doar din lista curentă?')){shopData().st.hidden.push(shopEdit);shopEdit=null;save()}break;case 'shopadd':shopAdd=true;shopAddId=null;shopAddSearch='';break;case 'shopaddid':shopAddId=n;break;case 'shopaddreset':shopAddId=null;break;case 'shopaddconfirm':{const q=Number(root.querySelector('#f-shopaddqty')?.value);if(!(q>0))return;const st=shopData().st;st.extras[shopAddId]=(st.extras[shopAddId]||0)+q;if(st.override[shopAddId]!=null)st.override[shopAddId]+=q;st.hidden=st.hidden.filter(x=>x!==shopAddId);shopAdd=false;shopAddId=null;save();break}case 'shopcopy':case 'shopshare':shopMenu=false;copyText(shopText(),a==='shopshare');return;case 'shopreset':if(confirm('Resetezi bifele de cumpărături pentru lista curentă?')){shopData().st.bought={};save()}shopMenu=false;break;case 'shoprestore':shopData().st.hidden=[];shopMenu=false;save();break;case 'shopclear':if(confirm('Golești lista curentă fără să modifici Planificatorul?')){const {st,rows}=shopData();st.hidden=rows.map(x=>x.f.id);save()}shopMenu=false;break;
 case 'prepmenu':prepMenu=!prepMenu;break;case 'prepprev':prepWeek=addDate(prepWeek,-7);break;case 'prepnext':prepWeek=addDate(prepWeek,7);break;case 'prepdate':prepDays=setToggle(prepDays,v);break;case 'prepfilter':prepFilter=v;break;case 'prepopen':prepOpen=prepOpen===v?'':v;break;case 'prepcopy':prepMenu=false;copyText(prepTasks().filter(t=>t.slots.some(s=>!prepped(s.id))).map(t=>`${t.n} — ${fmtq(t.slots.filter(s=>!prepped(s.id)).reduce((a,s)=>a+s.q,0))} ${t.u}`).join('\n'));return;case 'prepreset':if(confirm('Resetezi bifele doar pentru porțiile selectate?')){prepTasks().forEach(t=>t.slots.forEach(s=>delete db.prep[s.id]));save()}prepMenu=false;break;
-case 'nutri':showNutri=!showNutri;break;case 'fstate':fstate[n]=z==='c'?'c':'r';break;case 'orphanopen':orphanOpen=orphanOpen===v?'':v;break;case 'orphanassign':moveOrphan(v,z);break;case 'orphandismiss':if(confirm('Elimini marcajul de pregătire, fără să modifici Planificatorul?')){delete db.prep[v];save();orphanOpen=''}break;case 'todaymeal':todayOpen=v;route('today');return;case 'todayopen':todayOpen=todayOpen===v?'':v;break;case 'jnew':journalEntry={id:null,date:today(),meal:'Nespecificat',hunger:'',emotions:[],note:'',created:Date.now()};route('journalEdit');return;case 'jedit':journalEntry=clone(db.journal.find(x=>x.id===v));route('journalEdit');return;case 'jhunger':journalEntry.hunger=journalEntry.hunger===v?'':v;break;case 'jemotion':journalEntry.emotions=setToggle(journalEntry.emotions,v);break;case 'jnutadd':{const m=planSlots(journalEntry.date)[v];if(m)journalEntry.nutrition={name:m.name,items:mealNutritionItems(m)};break}case 'jnutremove':delete journalEntry.nutrition;break;case 'jsave':{const j=journalEntry;if(!j.date||(!j.note.trim()&&!j.hunger&&!j.emotions.length&&j.meal==='Nespecificat'&&!j.nutrition)){notify('Adaugă cel puțin o observație.');return}if(j.id)db.journal=db.journal.map(x=>x.id===j.id?clone(j):x);else db.journal.push({...clone(j),id:uid()});save();back();return}case 'jdelete':if(confirm('Ștergi această observație?')){db.journal=db.journal.filter(x=>x.id!==journalEntry.id);save();back();return}break;
+case 'nutri':showNutri=!showNutri;break;case 'fstate':fstate[n]=z==='c'?'c':'r';break;case 'orphanopen':orphanOpen=orphanOpen===v?'':v;break;case 'orphanassign':moveOrphan(v,z);break;case 'orphandismiss':if(confirm('Elimini marcajul de pregătire, fără să modifici Planificatorul?')){delete db.prep[v];save();orphanOpen=''}break;case 'todaymeal':todayOpen=v;route('today');return;case 'todayopen':todayOpen=todayOpen===v?'':v;break;case 'jnew':journalEntry={id:null,date:today(),meal:'Nespecificat',body:[],emotions:[],thoughts:[],note:'',created:Date.now()};initJOpen();route('journalEdit');return;case 'jedit':journalEntry=clone(db.journal.find(x=>x.id===v));journalEntry.body=[...(journalEntry.body||[]),...(journalEntry.hunger?[journalEntry.hunger]:[])];delete journalEntry.hunger;journalEntry.emotions=journalEntry.emotions||[];journalEntry.thoughts=journalEntry.thoughts||[];initJOpen();route('journalEdit');return;case 'jbody':journalEntry.body=setToggle(journalEntry.body,v);break;case 'jthought':journalEntry.thoughts=setToggle(journalEntry.thoughts,v);break;case 'jgrp':jOpen[v]=!jOpen[v];break;case 'jhunger':journalEntry.hunger=journalEntry.hunger===v?'':v;break;case 'jemotion':journalEntry.emotions=setToggle(journalEntry.emotions,v);break;case 'jnutadd':{const m=planSlots(journalEntry.date)[v];if(m)journalEntry.nutrition={name:m.name,items:mealNutritionItems(m)};break}case 'jnutremove':delete journalEntry.nutrition;break;case 'jsave':{const j=journalEntry;if(!j.date||(!j.note.trim()&&!(j.body||[]).length&&!j.emotions.length&&!(j.thoughts||[]).length&&j.meal==='Nespecificat'&&!j.nutrition)){notify('Adaugă cel puțin o observație.');return}if(j.id)db.journal=db.journal.map(x=>x.id===j.id?clone(j):x);else db.journal.push({...clone(j),id:uid()});save();back();return}case 'jdelete':if(confirm('Ștergi această observație?')){db.journal=db.journal.filter(x=>x.id!==journalEntry.id);save();back();return}break;
 default:return}render()});
 root.addEventListener('change',e=>{const el=e.target;if(el.dataset.check){const [a,...r]=el.dataset.check.split(':'),v=decodeURIComponent(r.join(':')),n=Number(v),val=el.checked;switch(a){case 'rcheck':val?detailChecks.add(n):detailChecks.delete(n);break;case 'excheck':gen.exclude=setToggle(gen.exclude,n);break;case 'shopcheck':{const {st,rows}=shopData(),x=rows.find(x=>x.f.id===n);if(x){st.bought[n]=val?Math.max(x.bought,x.total-x.home):0;save()}break}case 'prepcheck':{const t=prepTasks().find(t=>t.sig===v);if(t){t.slots.forEach(s=>{if(val)db.prep[s.id]=prepRecord(s);else delete db.prep[s.id]});save()}break}case 'prepslot':{const s=prepTasks().flatMap(t=>t.slots).find(s=>s.id===v);if(s){if(val)db.prep[v]=prepRecord(s);else delete db.prep[v];save()}break}}render();return}if(el.dataset.in&&el.type!=='search'&&el.tagName!=='TEXTAREA'){if(el.type==='number'){handleInput(el,true,true);setTimeout(()=>{if(root.contains(el))render()},180)}else handleInput(el,true)}});
 root.addEventListener('input',e=>{const el=e.target;if(!el.dataset.in)return;if(el.type==='search'||el.tagName==='TEXTAREA'||['bname'].includes(el.dataset.in))handleInput(el,false)});
