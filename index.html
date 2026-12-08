@@ -10615,6 +10615,8 @@ function stopActiveAudio() {
     activeAudio
   ) {
 
+    activeAudio._stopped = true;
+
     activeAudio.pause();
 
     activeAudio.src =
@@ -10791,6 +10793,7 @@ async function toggleAudio(button) {
   });
 
   audio.addEventListener("error", () => {
+    if (audio._stopped || audio !== activeAudio) return;
     button.classList.remove("loading", "is-playing");
     if (errorBox) {
       errorBox.style.display = "block";
