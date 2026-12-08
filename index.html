@@ -4569,7 +4569,7 @@ html:has(#careFood.active){scroll-behavior:auto!important;}
 #careFood .f-catalog-count{margin:12px 2px 14px;color:#62545d;font-size:12px;letter-spacing:.015em;font-weight:600;}
 #careFood .f-photo-card{border:1px solid rgba(115,89,104,.11)!important;box-shadow:0 6px 20px rgba(58,43,52,.055);border-radius:19px!important;transition:box-shadow .18s ease,transform .18s ease;}
 #careFood .f-photo-card:focus-within{box-shadow:0 0 0 2px #79566f,0 6px 20px rgba(58,43,52,.07);}
-#careFood .f-photo-card .f-photo{aspect-ratio:1.35;object-fit:cover;filter:saturate(1.45) contrast(1.08) brightness(1.04);}
+#careFood .f-photo-card .f-photo{aspect-ratio:1.35;object-fit:cover;filter:saturate(1.12) contrast(1.03) brightness(1.03);}
 #careFood .f-photo-copy{padding:14px 13px 15px;gap:7px;}
 #careFood button:focus-visible,#careFood input:focus-visible,#careFood select:focus-visible{outline:2px solid #79566f;outline-offset:3px;}
 @media (prefers-reduced-motion:reduce){#careFood .f-photo-card{transition:none;}}
@@ -12221,12 +12221,12 @@ function plate(items,type='Prânz',mode='guide'){
  const attrs=c=>canOpen(c)?`class="f-plate-action" data-f="${mode==='recipe'?'rplate':'bc'}:${c}" role="button" tabindex="0" aria-label="${present(c)?'Editează':'Adaugă'} ${category[c]}${c==='F'?' (opțional)':''}"`:'';
  const colors={L:'#e2e6dc',P:'#eee5ec',C:'#dfcdb1',G:'#d8c6a0',F:'#f2e7d8'},ink={L:'#596151',P:'#5c3d53',C:'#79654a',G:'#79654a',F:'#79654a'};
  const mark=(c,x,y)=>`<g class="f-plate-mark" fill="none" stroke="${ink[c]}" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" pointer-events="none">${present(c)?`<path d="M${x-6} ${y} l5 6 9 -15"/>`:`<path d="M${x-6} ${y} h12 M${x} ${y-6} v12"/>`}</g>`;
- const label=(c,x,y,lines)=>`<text x="${x}" y="${y}" text-anchor="middle" fill="${ink[c]}" font-size="11" font-weight="500" pointer-events="none">${lines.map((l,i)=>`<tspan x="${x}" dy="${i?14:0}">${l}</tspan>`).join('')}</text>`;
- const sector=(c,d,x,y,lines)=>`<g ${attrs(c)}><path d="${d}" fill="${colors[c]}" stroke="#fffdf9" stroke-width="2.5"/>${mark(c,x,y)}${label(c,x,y+25,lines)}</g>`;
+ const label=(c,x,y,lines,fs=11)=>`<text x="${x}" y="${y}" text-anchor="middle" fill="${ink[c]}" font-size="${fs}" font-weight="500" pointer-events="none">${lines.map((l,i)=>`<tspan x="${x}" dy="${i?14:0}">${l}</tspan>`).join('')}</text>`;
+ const sector=(c,d,x,y,lines,fs)=>`<g ${attrs(c)}><path d="${d}" fill="${colors[c]}" stroke="#fffdf9" stroke-width="2.5"/>${mark(c,x,y)}${label(c,x,y+25,lines,fs)}</g>`;
  const fat=`<g ${attrs('G')}><circle cx="239" cy="60" r="30" fill="#fffdf9" stroke="#ded9d1" stroke-width="1"/><circle cx="239" cy="60" r="24" fill="${colors.G}"/>${mark('G',239,60)}<path d="M264 72 l15 18 v13" fill="none" stroke="#8d8065" stroke-width="1" pointer-events="none"/><rect x="253" y="103" width="54" height="21" fill="transparent"/>${label('G',280,116,['Grăsimi'])}</g>`;
  const fruit=type==='Cină'?'':`<g ${attrs('F')}><circle cx="286" cy="180" r="23" fill="#fffdf9" stroke="#ded9d1" stroke-width="1"/><circle cx="286" cy="180" r="19" fill="${colors.F}"/>${mark('F',286,180)}<rect x="257" y="202" width="58" height="33" fill="transparent"/>${label('F',286,214,['Fruct','opțional'])}</g>`;
  const legend=`<div class="f-plate-legend"><span>${icon('check')} Prezent</span><span>${icon('plus')} De completat</span></div>`;
- return `<svg class="f-plate f-status-plate" viewBox="0 0 330 242" role="group" aria-label="Structura orientativă a mesei"><circle cx="145" cy="122" r="107" fill="#f4f1ea" stroke="#ded9d1" stroke-width="1.1"/>${sector('L','M145 25 A97 97 0 0 0 145 219 Z',97,106,['Legume și','verdețuri'])}${sector('P','M145 122 L145 25 A97 97 0 0 1 242 122 Z',187,72,['Proteine'])}${sector('C','M145 122 L242 122 A97 97 0 0 1 145 219 Z',187,157,['Carbohidrați','complecși'])}${fat}${fruit}</svg>${legend}`;
+ return `<svg class="f-plate f-status-plate" viewBox="0 0 330 242" role="group" aria-label="Structura orientativă a mesei"><circle cx="145" cy="122" r="107" fill="#f4f1ea" stroke="#ded9d1" stroke-width="1.1"/>${sector('L','M145 25 A97 97 0 0 0 145 219 Z',97,106,['Legume și','verdețuri'])}${sector('P','M145 122 L145 25 A97 97 0 0 1 242 122 Z',187,72,['Proteine'])}${sector('C','M145 122 L242 122 A97 97 0 0 1 145 219 Z',181,143,['Carbohidrați','complecși'],10)}${fat}${fruit}</svg>${legend}`;
 }
 const recipeLabel=r=>r.n;
 const mealLabel=m=>m.name;
