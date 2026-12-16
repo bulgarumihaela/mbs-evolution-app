@@ -13935,5 +13935,8 @@ new MutationObserver(function(m){for(var i=0;i<m.length;i++){var t=m[i].target;i
 document.addEventListener('click',sched,true);window.addEventListener('load',sched);setTimeout(sched,600);
 })();
 </script>
+<style id="solo-food">.nav,#mbsHub,.page:not(#careFood){display:none!important}#careFood{display:block!important}body{padding-bottom:24px!important}#careFood .f-back-hub,#careFood [data-f="go:hub"],#careFood [data-f="care"]{display:none!important}</style>
+<script id="solo-food-js">(function(){function go(){try{if(window.openPage){window.openPage('careFood');return true}}catch(e){}return false}var n=0;var t=setInterval(function(){if(go()||++n>40)clearInterval(t)},150);window.addEventListener('load',function(){setTimeout(go,300)})})();
+(function(){function h(){document.querySelectorAll('#careFood button,#careFood a').forEach(function(b){if(/Înapoi la Corp/.test(b.textContent))b.style.display='none'})}new MutationObserver(h).observe(document.documentElement,{childList:true,subtree:true});h()})();</script>
 </body>
 </html>
