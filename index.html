@@ -13965,7 +13965,7 @@ function check(){
  var st=rd();
  if(ok()){if(el){el.remove();el=null}return}
  if(st.h&&gasit(st.h))show('Accesul tău a expirat. Scrie-mi pentru un cod nou.');
- else show('Introdu codul primit de la mine.');
+ else show('Introdu codul de acces ca să deschizi aplicația.');
 }
 function start(){check();setInterval(check,60000);document.addEventListener('visibilitychange',function(){if(!document.hidden)check()})}
 if(document.body)start();else document.addEventListener('DOMContentLoaded',start);
