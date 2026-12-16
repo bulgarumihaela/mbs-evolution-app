@@ -10531,7 +10531,7 @@ async function exportFoodBackup(){
  const payload={app:'MBS Evolution',module:'Alimentatie',format:'mbs-food-backup',formatVersion:1,exportedAt:new Date().toISOString(),data:db};
  const txt=JSON.stringify(payload,null,2),fname='MBS-Alimentatie-backup-'+today()+'.json';
  const blob=new Blob([txt],{type:'application/json;charset=utf-8'});
- try{const f=new File([txt],fname,{type:'application/json'});if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:'Copie MBS Alimentație'});try{localStorage.setItem('mbsFoodLastBackup',today())}catch(e){}return}}catch(e){if(e&&e.name==='AbortError')return}
+ try{const f=new File([txt],fname,{type:'application/json'});if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f]});try{localStorage.setItem('mbsFoodLastBackup',today())}catch(e){}return}}catch(e){if(e&&e.name==='AbortError')return}
  if(window.Telegram&&Telegram.WebApp&&Telegram.WebApp.initData){try{await copyText(txt,false,'Copia a fost copiată. Lipește-o într-o notiță și salveaz-o.');try{localStorage.setItem('mbsFoodLastBackup',today())}catch(e){}return}catch(e){}}
  const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='MBS-Alimentatie-backup-'+today()+'.json';try{localStorage.setItem('mbsFoodLastBackup',today())}catch(e){}document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);
 }
