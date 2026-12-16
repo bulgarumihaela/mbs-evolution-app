@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ro">
+<html lang="ro" data-solo-wait>
 <head>
 <meta charset="UTF-8">
 
@@ -4992,8 +4992,8 @@ body:has(#careFood.active) .app:has(#careFood[data-f-telegram="true"]){padding-t
 .hubpage .f-lesson-body ul,.hubpage .f-lesson-body ol{padding-left:20px;margin:8px 0}
 .hubpage .f-lesson-body li{margin-bottom:6px}
 </style>
-<style id="solo-food">.nav,#mbsHub,.page:not(#careFood){display:none!important}#careFood{display:block!important}body{padding-bottom:24px!important}#careFood .f-back-hub,#careFood [data-f="go:hub"],#careFood [data-f="care"]{display:none!important}html:not(.solo-ready) body{visibility:hidden!important}</style>
-</head>
+<style id="solo-wait">html[data-solo-wait] body{visibility:hidden!important}</style>
+<script>setTimeout(function(){document.documentElement.removeAttribute("data-solo-wait")},4000)</script></head>
 
 
 <body>
@@ -13936,7 +13936,8 @@ new MutationObserver(function(m){for(var i=0;i<m.length;i++){var t=m[i].target;i
 document.addEventListener('click',sched,true);window.addEventListener('load',sched);setTimeout(sched,600);
 })();
 </script>
-<script id="solo-food-js">(function(){function go(){try{if(window.openPage){window.openPage('careFood');setTimeout(function(){document.documentElement.classList.add('solo-ready')},120);return true}}catch(e){}return false}setTimeout(function(){document.documentElement.classList.add('solo-ready')},3500);var n=0;var t=setInterval(function(){if(go()||++n>40)clearInterval(t)},150);window.addEventListener('load',function(){setTimeout(go,300)})})();
-(function(){function h(){document.querySelectorAll('#careFood button,#careFood a').forEach(function(b){if(/Înapoi la Corp/.test(b.textContent))b.style.visibility='hidden';b.style.pointerEvents='none'})}new MutationObserver(h).observe(document.documentElement,{childList:true,subtree:true});h()})();</script>
+<style id="solo-food">.nav,#mbsHub,.page:not(#careFood){display:none!important}#careFood{display:block!important}body{padding-bottom:24px!important}#careFood .f-back-hub,#careFood [data-f="go:hub"],#careFood [data-f="care"]{display:none!important}html body #careFood.page{display:block!important}</style>
+<script id="solo-food-js">(function(){function go(){try{if(window.openPage){window.openPage('careFood');setTimeout(function(){document.documentElement.removeAttribute('data-solo-wait')},120);return true}}catch(e){}return false}setTimeout(function(){document.documentElement.removeAttribute('data-solo-wait')},3500);var n=0;var t=setInterval(function(){if(go()||++n>40)clearInterval(t)},150);window.addEventListener('load',function(){setTimeout(go,300)})})();
+(function(){function h(){document.querySelectorAll('#careFood button,#careFood a').forEach(function(b){if(/Înapoi la Corp/.test(b.textContent)){b.style.visibility='hidden';b.style.pointerEvents='none'}})}new MutationObserver(h).observe(document.documentElement,{childList:true,subtree:true});h()})();</script>
 </body>
 </html>
